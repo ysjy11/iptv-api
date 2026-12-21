@@ -9,7 +9,7 @@ https://urlzf.zone.id/iptv-api/output/user_result.m3u    综合比较全，每�
 http://8.138.7.223/so/uploads/jk/lmds.txt
 http://118.89.172.248:8025/jar/zb.php
 https://gh-proxy.com/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u 稳定央视卫视
-http://192.168.50.250:1905/interface.m3u
+http://iptv.yimoty.ccwu.cc 
 https://live.zbds.top/tv/iptv4.m3u  #每日更新
 https://live.zbds.top/tv/iptv4.txt  #每日更新
 https://live.zbds.top/tv/iptv6.m3u  #每日更新
