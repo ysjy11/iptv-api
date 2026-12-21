@@ -29,6 +29,14 @@ cdn5.163189.xyz
 cdn.jdshipin.com
 ottrrs.hl.chinamobile.com/PLTV/88888888
 
+
+
+
+
+http://74.91.26.218:82/live/cctv1hd.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
+http://173.208.212.130:8181/1080p/cctv1.m3u8
+http://173.208.212.130:8181/720p/cctv1.m3u8
 http://220.169.100.41:10087/udp/239.76.251.87:9000
 http://113.206.73.74:8089/newlive/live/hls/1/live.m3u8
 http://222.169.85.8:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
