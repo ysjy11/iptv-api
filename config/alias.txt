@@ -5,28 +5,41 @@
 # Format: Main name (corresponds to channel name in demo.txt template), alias1, alias2, alias3
 # Aliases support regex matching. Aliases starting with re: are recognized as regular expressions, e\.g\. CCTV-1,re:(?i)^\s*CCTV[-\s_]*0?1(?![0-9Kk+])[\s\S]*$
 
-# 这是频道名称的别名名单，用于获取接口时将多种名称映射为一个名称的结果，可以提升获取量与准确率
-# 格式：主名,别名1,别名2,别名3……（第一列即主名，固定保留；同一主名下已去重）
-# 支持正则别名：以 re: 开头的别名按正则表达式匹配
-
 CCTV-1 综合,re:(?i)^\s*CCTV[-\s_]*0?1(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV1,CCTV-01,CCTV-01_ITV,CCTV-01北联,CCTV-01电信,CCTV-01东联,CCTV-01高码,CCTV-01高清,CCTV-01广西,CCTV-01梅州,CCTV-01咪咕,CCTV-01汝阳,CCTV-01山东,CCTV-01上海,CCTV-01斯特,CCTV-01四川,CCTV-01太原,CCTV-01天津,CCTV-01影视,CCTV-01浙江,CCTV-01重庆,CCTV1综合,CCTV1(B),CCTV1[1920*1080],CCTV1「IPV6」,CCTV1HD,CCTV-1HD,CCTV1-标清,CCTV-1高清,CCTV1-综合,CCTV-1综合ᴴᴰ,央视综合,cctv1-综合,cctv1 8m1080,[BD]cctv1 8m1080,[BD]cctv1,[BD]cctv-1,[BD]cctv1-综合,[BD]cctv-1综合,CCTV1HD 1080P,cctv1,央视综合Pdtv,备用源1:CCTV-1,备用源1:CCTV1,备用源2:CCTV1,CCTV-1 综合,CCTV-01 ITV,中央電視台 綜合頻道,备用源1:CCTV-1 (1080p),CCTV-1綜合,CCTV1綜合
-CCTV-2 财经,re:(?i)^\s*CCTV[-\s_]*0?2(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV2,CCTV-02北联,CCTV-02电信,CCTV-02东联,CCTV-02高码,CCTV-02高清,CCTV-02广西,CCTV-02梅州,CCTV-02咪咕,CCTV-02汝阳,CCTV-02山东,CCTV-02上海,CCTV-02斯特,CCTV-02四川,CCTV-02太原,CCTV-02天津,CCTV-02影视,CCTV-02浙江,CCTV-02重庆,CCTV2财经,CCTV2[1280*720],CCTV2「IPV6」,CCTV20241,CCTV22,CCTV250,CCTV2HD,CCTV-2HD,CCTV2-标清,CCTV2-财经,CCTV-2财经ᴴᴰ,CCTV-2高清,cctv2 高清,cctv2 8m1080,cctv2-财经,[BD]cctv2 8m1080,[BD]cctv2 高清,[BD]cctv-2,[BD]cctv-2财经,[BD]cctv2-财经,CCTV-02,备用源1:CCTV2,CCTV-2 财经
-CCTV-3 综艺,re:(?i)^\s*CCTV[-\s_]*0?3(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV3,CCTV-03,CCTV-03_ITV,CCTV-03北联,CCTV-03电信,CCTV-03东联,CCTV-03高码,CCTV-03高清,CCTV-03广西,CCTV-03梅州,CCTV-03咪咕,CCTV-03汝阳,CCTV-03山东,CCTV-03上海,CCTV-03斯特,CCTV-03四川,CCTV-03太原,CCTV-03天津,CCTV-03影视,CCTV-03浙江,CCTV-03重庆,CCTV3综艺,CCTV3[1920*1080],CCTV3「IPV6」,CCTV3HD,CCTV-3HD,CCTV3-标清,CCTV-3高清,CCTV-3-高清,CCTV3-综艺,CCTV-3综艺ᴴᴰ,cctv3-综艺,cctv3 高清,[BD]cctv3 高清,[BD]cctv3,[BD]cctv-3,[BD]cctv3-综艺,CCTV3HD 1080P,备用源1:CCTV3,CCTV-3 综艺,CCTV-03 ITV
-CCTV-4 中文国际,re:(?i)^\s*CCTV[-\s_]*0?4(?![0-9Kk+＋])(?!.*(?:欧洲|歐洲|美洲|Europe|America|Americas))(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV4,CCTV-04,CCTV-04_ITV,CCTV-04北联,CCTV-04电信,CCTV-04东联,CCTV-04高码,CCTV-04高清,CCTV-04广西,CCTV-04梅州,CCTV-04咪咕,CCTV-04汝阳,CCTV-04山东,CCTV-04上海,CCTV-04斯特,CCTV-04四川,CCTV-04太原,CCTV-04天津,CCTV-04影视,CCTV-04浙江,CCTV-04重庆,CCTV4[1280*720],CCTV4[1920*1080],CCTV4「IPV6」,CCTV42,CCTV450,CCTV4HD,CCTV-4HD,CCTV-4标清,CCTV-4高清,cctv4-国际,cctv4 高清,cctv-4 中文国际,[BD]cctv4 高清,[BD]cctv-4 中文国际,[BD]cctv4,[BD]cctv-4,BD]cctv-4中文国际,CCTV4HD 1080P,CCTV-4亚洲 1080P,cc4中文国际,cc4国际,备用源1:CCTV4,CCTV-04 ITV
-CCTV-5 体育,re:(?i)^(?!.*(?:\+|＋|plus))(?!\s*CCTV[-\s_]*0?5\s*p(?:\b|[_\s-]))\s*CCTV[-\s_]*0?5(?![0-9Kk])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV5,CCTV-05,CCTV-05_ITV,CCTV-05北联,CCTV-05电信,CCTV-05东联,CCTV-05高码,CCTV-05高清,CCTV-05广西,CCTV-05梅州,CCTV-05咪咕,CCTV-05汝阳,CCTV-05山东,CCTV-05上海,CCTV-05斯特,CCTV-05四川,CCTV-05太原,CCTV-05天津,CCTV-05影视,CCTV-05浙江,CCTV-05重庆,CCTV5体育,CCTV-5 体育,CCTV-5体育（高码率）,CCTV5[1920*1080],CCTV5「IPV6」,CCTV5HD,CCTV-5HD,CCTV5-标清,CCTV-5高清,CCTV-5-高清,CCTV-5高清测试,CCTV5-体育,CCTV-5体育ᴴᴰ,[BD]cctv5 高清,[BD]cctv5,[BD]cctv5-体育,[BD]cctv-5,CCTV5HD 1080P,央视五套,CCTV-05 ITV
+CCTV-2 财经,re:(?i)^\s*CCTV[-\s_]*0?2(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV2,CCTV-02北联,CCTV-02电信,CCTV-02东联,CCTV-02高码,CCTV-02高清,CCTV-02广西,CCTV-02梅州,CCTV-02咪咕,CCTV-02汝阳,CCTV-02山东,CCTV-02上海,CCTV-02斯特,CCTV-02四川,CCTV-02太原,CCTV-02天津,CCTV-02影视,CCTV-02浙江,CCTV-02重庆,CCTV2财经,CCTV2[1280*720],CCTV2「IPV6」,CCTV20241,CCTV22,CCTV250,CCTV2HD,CCTV-2HD,CCTV2-标清,CCTV2-财经,CCTV-2财经ᴴᴰ,CCTV-2高清,cctv2 高清,cctv2 8m1080,cctv2-财经,[BD]cctv2 8m1080,[BD]cctv2 高清,[BD]cctv-2,[BD]cctv-2财经,[BD]cctv2-财经,CCTV-02,备用源1:CCTV2,CCTV-2 财经,CCTV2高清
+
+CCTV-3 综艺,re:(?i)^\s*CCTV[-\s_]*0?3(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV3,CCTV-03,CCTV-03_ITV,CCTV-03北联,CCTV-03电信,CCTV-03东联,CCTV-03高码,CCTV-03高清,CCTV-03广西,CCTV-03梅州,CCTV-03咪咕,CCTV-03汝阳,CCTV-03山东,CCTV-03上海,CCTV-03斯特,CCTV-03四川,CCTV-03太原,CCTV-03天津,CCTV-03影视,CCTV-03浙江,CCTV-03重庆,CCTV3综艺,CCTV3[1920*1080],CCTV3「IPV6」,CCTV3HD,CCTV-3HD,CCTV3-标清,CCTV-3高清,CCTV-3-高清,CCTV3-综艺,CCTV-3综艺ᴴᴰ,cctv3-综艺,cctv3 高清,[BD]cctv3 高清,[BD]cctv3,[BD]cctv-3,[BD]cctv3-综艺,CCTV3HD 1080P,备用源1:CCTV3,CCTV-3 综艺,CCTV-03 ITV,CCTV3高清
+
+CCTV-4 中文国际,re:(?i)^\s*CCTV[-\s_]*0?4(?![0-9Kk+＋])(?!.*(?:欧洲|歐洲|美洲|Europe|America|Americas))(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV4,CCTV-04,CCTV-04_ITV,CCTV-04北联,CCTV-04电信,CCTV-04东联,CCTV-04高码,CCTV-04高清,CCTV-04广西,CCTV-04梅州,CCTV-04咪咕,CCTV-04汝阳,CCTV-04山东,CCTV-04上海,CCTV-04斯特,CCTV-04四川,CCTV-04太原,CCTV-04天津,CCTV-04影视,CCTV-04浙江,CCTV-04重庆,CCTV4[1280*720],CCTV4[1920*1080],CCTV4「IPV6」,CCTV42,CCTV450,CCTV4HD,CCTV-4HD,CCTV-4标清,CCTV-4高清,cctv4-国际,cctv4 高清,cctv-4 中文国际,[BD]cctv4 高清,[BD]cctv-4 中文国际,[BD]cctv4,[BD]cctv-4,BD]cctv-4中文国际,CCTV4HD 1080P,CCTV-4亚洲 1080P,cc4中文国际,cc4国际,备用源1:CCTV4,CCTV-04 ITV,CCTV4高清
+
+CCTV-5 体育,re:(?i)^(?!.*(?:\+|＋|plus))(?!\s*CCTV[-\s_]*0?5\s*p(?:\b|[_\s-]))\s*CCTV[-\s_]*0?5(?![0-9Kk])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV5,CCTV-05,CCTV-05_ITV,CCTV-05北联,CCTV-05电信,CCTV-05东联,CCTV-05高码,CCTV-05高清,CCTV-05广西,CCTV-05梅州,CCTV-05咪咕,CCTV-05汝阳,CCTV-05山东,CCTV-05上海,CCTV-05斯特,CCTV-05四川,CCTV-05太原,CCTV-05天津,CCTV-05影视,CCTV-05浙江,CCTV-05重庆,CCTV5体育,CCTV-5 体育,CCTV-5体育（高码率）,CCTV5[1920*1080],CCTV5「IPV6」,CCTV5HD,CCTV-5HD,CCTV5-标清,CCTV-5高清,CCTV-5-高清,CCTV-5高清测试,CCTV5-体育,CCTV-5体育ᴴᴰ,[BD]cctv5 高清,[BD]cctv5,[BD]cctv5-体育,[BD]cctv-5,CCTV5HD 1080P,央视五套,CCTV-05 ITV,CCTV5高清
+
 CCTV-5+ 体育赛事,re:(?i)^\s*CCTV[-\s_]*0?5\s*(?:\+|＋|p(?:lus)?\b)[\s\S]*$,CCTV5+,CCTV5＋,CCTV5+ 体育赛事,CCTV5+[1920*1080],CCTV-5+_ITV,CCTV5+「IPV6」,CCTV5+HD,CCTV-5+HD,CCTV-5+北联,CCTV-5+电信,CCTV-5+高码,CCTV-5+高清,CCTV-5+广西,CCTV-5+梅州,CCTV-5+咪咕,CCTV-5+汝阳,CCTV-5+四川,CCTV-5+太原,CCTV5+体育赛事,CCTV5+-体育赛事,CCTV-5+体育赛事ᴴᴰ,CCTV-5+天津,CCTV-5+影视,CCTV-5+浙江,CCTV-5+重庆,CCTV5+斯特,CCTV5+体育,[BD]cctv5 plus 8m1080,[BD]cctv5 plus高清,备用源1:CCTV5+,备用源2:CCTV5+,备用源3:CCTV5+,CCTV-5+ 体育赛事,CCTV-5+ITV,CCTV5P,CCTV-5P,CCTV5Plus,CCTV-5Plus,CCTV 5 Plus,CCTV5 Plus
-CCTV-6 电影,re:(?i)^\s*CCTV[-\s_]*0?6(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV6,CCTV-06,CCTV-06_ITV,CCTV-06北联,CCTV-06电信,CCTV-06东联,CCTV-06高码,CCTV-06高清,CCTV-06广西,CCTV-06梅州,CCTV-06咪咕,CCTV-06汝阳,CCTV-06山东,CCTV-06上海,CCTV-06斯特,CCTV-06四川,CCTV-06太原,CCTV-06天津,CCTV-06影视,CCTV-06浙江,CCTV-06重庆,CCTV6电影,CCTV6[1920*1080],CCTV6「IPV6」,CCTV650,CCTV6HD,CCTV-6HD,CCTV6-标清,CCTV6-电影,CCTV-6电影ᴴᴰ,CCTV-6高清,CCTV-6-高清,CCTV-6高清测试,cctv6-电影,cctv6 高清,[BD]cctv6 高清,[BD]cctv6,[BD]cctv-6,[BD]cctv6-电影,CCTV-6电影 1080P,备用源1:CCTV-6,备用源1:CCTV6,CCTV-6 电影,CCTV-06 ITV,China Movie Channel,备用源1:CCTV-6 (1080p)
-CCTV-7 国防军事,re:(?i)^\s*CCTV[-\s_]*0?7(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV7,CCTV7 国防军事,CCTV7[1920*1080],CCTV7「IPV6」,CCTV72,CCTV750,CCTV7HD,CCTV-7HD,CCTV7-标清,CCTV-7高清,CCTV7-国防军事,CCTV-7国防军事ᴴᴰ,CCTV7-军农,CCTV-07,CCTV-07_ITV,CCTV-07北联,CCTV-07电信,CCTV-07东联,CCTV-07高码,CCTV-07高清,CCTV-07广西,CCTV-07梅州,CCTV-07咪咕,CCTV-07汝阳,CCTV-07山东,CCTV-07上海,CCTV-07斯特,CCTV-07四川,CCTV-07太原,CCTV-07天津,CCTV-07影视,CCTV-07浙江,CCTV-07重庆,CCTV7军事,CCTV国防军事,cctv7 高清,[BD]cctv7 高清,[BD]cctv7,[BD]cctv-7,[BD]cctv7-军农,CCTV7HD 1080P,CCTV-7国防军事 1080P,CCTV-国防军事HD,CCTV-国防军事,备用源1:CCTV7,CCTV-7 国防军事,CCTV7国防军事,CCTV-07 ITV
-CCTV-8 电视剧,re:(?i)^\s*CCTV[-\s_]*0?8(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV8,CCTV8 电视剧,CCTV8[1920*1080],CCTV8「IPV6」,CCTV8HD,CCTV-8HD,CCTV8-标清,CCTV8-电视剿,CCTV-8电视剿,CCTV8-电视剧,CCTV-8电视剧ᴴᴰ,CCTV-8高清,CCTV-8-高清,CCTV-08,CCTV-08_ITV,CCTV-08北联,CCTV-08电信,CCTV-08东联,CCTV-08高码,CCTV-08高清,CCTV-08广西,CCTV-08梅州,CCTV-08咪咕,CCTV-08汝阳,CCTV-08山东,CCTV-08上海,CCTV-08斯特,CCTV-08四川,CCTV-08太原,CCTV-08天津,CCTV-08影视,CCTV-08浙江,CCTV-08重庆,CCTV8电视剧,cctv8 高清,[BD]cctv8 高清,[BD]cctv8,[BD]cctv-8,[BD]cctv8-电视剧,CCTV8HD 1080P,cc8电视剧,备用源1:CCTV8,CCTV-08 ITV
-CCTV-9 纪录,re:(?i)^\s*CCTV[-\s_]*0?9(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV9,CCTV9 纪录,CCTV9[1920*1080],CCTV9「IPV6」,CCTV92,CCTV950,CCTV9HD,CCTV-9HD,CCTV9-标清,CCTV-9高清,CCTV9-纪录,CCTV-9纪录ᴴᴰ,CCTV-09,CCTV-09_ITV,CCTV-09北联,CCTV-09电信,CCTV-09东联,CCTV-09高码,CCTV-09高清,CCTV-09广西,CCTV-09梅州,CCTV-09咪咕,CCTV-09汝阳,CCTV-09山东,CCTV-09上海,CCTV-09斯特,CCTV-09四川,CCTV-09太原,CCTV-09天津,CCTV-09影视,CCTV-09浙江,CCTV-09重庆,CCTV9纪录,cctv9 高清,[BD]cctv9 高清,[BD]cctv-9,[BD]cctv-9纪录,[BD]cctv9-纪录,CCTV9HD 1080P,备用源1:CCTV9,CCTV-9 纪录,CCTV-09 ITV,央视纪录
-CCTV-10 科教,re:(?i)^\s*CCTV[-\s_]*0?10(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV10,CCTV10 科教,CCTV10[1920*1080],CCTV-10_ITV,CCTV10「IPV6」,CCTV102,CCTV1050,CCTV10HD,CCTV-10HD,CCTV-10北联,CCTV10-标清,CCTV-10电信,CCTV-10东联,CCTV-10高码,CCTV-10高清,CCTV-10广西,CCTV10-科教,CCTV-10科教ᴴᴰ,CCTV-10梅州,CCTV-10咪咕,CCTV-10汝阳,CCTV-10山东,CCTV-10上海,CCTV-10斯特,CCTV-10四川,CCTV-10太原,CCTV-10天津,CCTV-10影视,CCTV-10浙江,CCTV-10重庆,CCTV10科教,cctv10 高清,cctv10-科教,[BD]cctv10 高清,[BD]cctv10,[BD]cctv-10,[BD]cctv10-科教,[BD]cctv-10科教,CCTV10HD 1080P,备用源1:CCTV10,CCTV-10 ITV
-CCTV-11 戏曲,re:(?i)^\s*CCTV[-\s_]*0?11(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV11,CCTV11 戏曲,CCTV11[1280*720],CCTV-11_ITV,CCTV11「IPV6」,CCTV1150,CCTV11HD,CCTV-11HD,CCTV-11北联,CCTV11-标清,CCTV-11电信,CCTV-11东联,CCTV-11高码,CCTV-11高清,CCTV-11广西,CCTV-11梅州,CCTV-11咪咕,CCTV-11汝阳,CCTV-11山东,CCTV-11上海,CCTV-11斯特,CCTV-11四川,CCTV-11太原,CCTV-11天津,CCTV11-戏曲,CCTV-11戏曲ᴴᴰ,CCTV-11影视,CCTV-11浙江,CCTV-11重庆,CCTV11戏曲,CCTV戏曲,CCTV-戏曲,cctv11 高清,CCTV11HD 1080P,备用源1:CCTV-11,备用源2:CCTV-11,CCTV-11 戏曲,CCTV-11 ITV
-CCTV-12 社会与法,re:(?i)^\s*CCTV[-\s_]*0?12(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV12,CCTV12 社会与法,CCTV-12 社会与法,CCTV-12社会与法（5.1环绕声）,CCTV12[1920*1080],CCTV-12_ITV,CCTV12「IPV6」,CCTV122,CCTV1250,CCTV12HD,CCTV-12HD,CCTV-12北联,CCTV12-标清,CCTV-12电信,CCTV-12东联,CCTV-12高码,CCTV-12高清,CCTV-12广西,CCTV-12梅州,CCTV-12咪咕,CCTV-12汝阳,CCTV-12山东,CCTV-12上海,CCTV12-社会与法,CCTV-12社会与法ᴴᴰ,CCTV-12斯特,CCTV-12四川,CCTV-12太原,CCTV-12天津,CCTV-12影视,CCTV-12浙江,CCTV-12重庆,CCTV12社会与法,cctv12 高清,cctv12-社会与法,[BD]cctv12 高清,[BD]cctv12,[BD]cctv-12社会与法,CCTV12HD 1080P,备用源1:CCTV12,备用源2:CCTV12,CCTV-12 ITV
-CCTV-13 新闻,re:(?i)^\s*CCTV[-\s_]*0?13(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV13,CCTV13 新闻,CCTV13[1920*1080],CCTV13「IPV6」,CCTV1350,CCTV13HD,CCTV-13HD,CCTV-13北联,CCTV13-标清,CCTV-13电信,CCTV-13东联,CCTV-13高码,CCTV-13高清,CCTV-13广西,CCTV-13梅州,CCTV-13咪咕,CCTV-13汝阳,CCTV-13山东,CCTV-13上海,CCTV-13斯特,CCTV-13四川,CCTV-13太原,CCTV-13天津,CCTV13听电视,CCTV13-新闻,CCTV-13新闻ᴴᴰ,CCTV-13影视,CCTV-13浙江,CCTV-13重庆,CCTV13新闻,cctv13 高清,[BD]cctv13,[BD]cctv-13新闻,[BD]cctv13-新闻,CCTV13HD 1080P,备用源1:CCTV13,CCTV-13 新闻,中国中央电视台新闻频道,CCTV13听
-CCTV-14 少儿,re:(?i)^\s*CCTV[-\s_]*0?14(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV14,CCTV14 少儿,CCTV14[1920*1080],CCTV-14_ITV,CCTV14「IPV6」,CCTV1450,CCTV14HD,CCTV-14HD,CCTV-14北联,CCTV14-标清,CCTV-14电信,CCTV-14东联,CCTV-14高码,CCTV-14高清,CCTV-14广西,CCTV-14梅州,CCTV-14咪咕,CCTV-14汝阳,CCTV-14山东,CCTV-14上海,CCTV14-少儿,CCTV-14少儿ᴴᴰ,CCTV-14斯特,CCTV-14四川,CCTV-14太原,CCTV-14天津,CCTV-14影视,CCTV-14浙江,CCTV-14重庆,CCTV14少儿,CCTV少儿,CCTV-少儿,cctv14 高清,[BD]cctv14,[BD]cctv14少儿 高清,[BD]cctv14-少儿,[BD]cctv-14少儿,CCTV14HD 1080P,备用源1:CCTV14,CCTV-14 少儿,CCTV-14 ITV,央视少儿
-CCTV-15 音乐,re:(?i)^\s*CCTV[-\s_]*0?15(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV15,CCTV15 音乐,CCTV-15(音乐),CCTV15[1280*720],CCTV-15_ITV,CCTV15「IPV6」,CCTV150,CCTV1550,CCTV15HD,CCTV-15HD,CCTV-15北联,CCTV15-标清,CCTV-15电信,CCTV-15东联,CCTV-15高码,CCTV-15高清,CCTV-15广西,CCTV-15梅州,CCTV-15咪咕,CCTV-15汝阳,CCTV-15山东,CCTV-15上海,CCTV-15斯特,CCTV-15四川,CCTV-15太原,CCTV-15天津,CCTV15-音乐,CCTV-15音乐ᴴᴰ,CCTV-15影视,CCTV-15浙江,CCTV-15重庆,CCTV15音乐,CCTV音乐,CCTV娱乐,CCTV-娱乐,CCTV-15 音乐,cctv-15音乐,cctv15 高清,[BD]cctv15,[BD]cctv-15音乐,[BD]cctv15-音乐,CCTV15HD 1080P,CCTV-15音乐 1080P,cc娱乐,备用源1:CCTV15,CCTV-15 ITV
-CCTV-16 奥林匹克,re:(?i)^\s*CCTV[-\s_]*0?16(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV16,CCTV16 4K,CCTV-16 4K,CCTV16 奥林匹克,CCTV-16 奥林匹克,CCTV-16奥林匹克（5.1环绕声）,CCTV-16奥林匹克4K（5.1环绕声）,CCTV16(4K),CCTV16[1920*1080],CCTV-16_ITV,CCTV16「IPV6」,CCTV16-4K,CCTV-16-4K,CCTV16-4K-25PHLG源,CCTV16HD,CCTV-16HD,CCTV16-奥林匹克,CCTV16奥林匹克4K,CCTV-16奥林匹克ᴴᴰ,CCTV-16北联,CCTV-16电信,CCTV-16高码,CCTV-16高清,CCTV-16梅州,CCTV-16咪咕,CCTV-16汝阳,CCTV-16太原,CCTV-16天津,CCTV-16影视,CCTV-16浙江,CCTV16体育赛事,cctv16 高清,[BD]cctv16 奥林匹克 高清,[BD]cctv16,CCTV16HD 1080P,CCTV 16 奥林匹克4k,CCTV16奥林匹克,CCTV-16 ITV,cctv16
-CCTV-17 农业农村,re:(?i)^\s*CCTV[-\s_]*0?17(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV17,CCTV17 农业农村,CCTV-17 农业农村,CCTV-17农业农村（5.1环绕声）,CCTV17[1920*1080],CCTV-17_ITV,CCTV17「IPV6」,CCTV172,CCTV17HD,CCTV-17HD,CCTV-17北联,CCTV17-标清,CCTV-17电信,CCTV-17高码,CCTV-17高清,CCTV-17广西,CCTV-17梅州,CCTV-17咪咕,CCTV17-农业农村,CCTV-17农业农村ᴴᴰ,CCTV-17汝阳,CCTV-17上海,CCTV-17四川,CCTV-17太原,CCTV-17天津,CCTV-17影视,CCTV-17浙江,CCTV-17重庆,CCTV17农业农村,cctv17 高清,[BD]cctv17 农业农村 高清,CCTV17HD 1080P,CCTV-17-农业农村,备用源1:CCTV17,CCTV-17 ITV
+CCTV-6 电影,re:(?i)^\s*CCTV[-\s_]*0?6(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV6,CCTV-06,CCTV-06_ITV,CCTV-06北联,CCTV-06电信,CCTV-06东联,CCTV-06高码,CCTV-06高清,CCTV-06广西,CCTV-06梅州,CCTV-06咪咕,CCTV-06汝阳,CCTV-06山东,CCTV-06上海,CCTV-06斯特,CCTV-06四川,CCTV-06太原,CCTV-06天津,CCTV-06影视,CCTV-06浙江,CCTV-06重庆,CCTV6电影,CCTV6[1920*1080],CCTV6「IPV6」,CCTV650,CCTV6HD,CCTV-6HD,CCTV6-标清,CCTV6-电影,CCTV-6电影ᴴᴰ,CCTV-6高清,CCTV-6-高清,CCTV-6高清测试,cctv6-电影,cctv6 高清,[BD]cctv6 高清,[BD]cctv6,[BD]cctv-6,[BD]cctv6-电影,CCTV-6电影 1080P,备用源1:CCTV-6,备用源1:CCTV6,CCTV-6 电影,CCTV-06 ITV,China Movie Channel,备用源1:CCTV-6 (1080p),CCTV6高清,电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬
+
+
+CCTV-7 国防军事,re:(?i)^\s*CCTV[-\s_]*0?7(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV7,CCTV7 国防军事,CCTV7[1920*1080],CCTV7「IPV6」,CCTV72,CCTV750,CCTV7HD,CCTV-7HD,CCTV7-标清,CCTV-7高清,CCTV7-国防军事,CCTV-7国防军事ᴴᴰ,CCTV7-军农,CCTV-07,CCTV-07_ITV,CCTV-07北联,CCTV-07电信,CCTV-07东联,CCTV-07高码,CCTV-07高清,CCTV-07广西,CCTV-07梅州,CCTV-07咪咕,CCTV-07汝阳,CCTV-07山东,CCTV-07上海,CCTV-07斯特,CCTV-07四川,CCTV-07太原,CCTV-07天津,CCTV-07影视,CCTV-07浙江,CCTV-07重庆,CCTV7军事,CCTV国防军事,cctv7 高清,[BD]cctv7 高清,[BD]cctv7,[BD]cctv-7,[BD]cctv7-军农,CCTV7HD 1080P,CCTV-7国防军事 1080P,CCTV-国防军事HD,CCTV-国防军事,备用源1:CCTV7,CCTV-7 国防军事,CCTV7国防军事,CCTV-07 ITV,CCTV7高清
+
+CCTV-8 电视剧,re:(?i)^\s*CCTV[-\s_]*0?8(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV8,CCTV8 电视剧,CCTV8[1920*1080],CCTV8「IPV6」,CCTV8HD,CCTV-8HD,CCTV8-标清,CCTV8-电视剿,CCTV-8电视剿,CCTV8-电视剧,CCTV-8电视剧ᴴᴰ,CCTV-8高清,CCTV-8-高清,CCTV-08,CCTV-08_ITV,CCTV-08北联,CCTV-08电信,CCTV-08东联,CCTV-08高码,CCTV-08高清,CCTV-08广西,CCTV-08梅州,CCTV-08咪咕,CCTV-08汝阳,CCTV-08山东,CCTV-08上海,CCTV-08斯特,CCTV-08四川,CCTV-08太原,CCTV-08天津,CCTV-08影视,CCTV-08浙江,CCTV-08重庆,CCTV8电视剧,cctv8 高清,[BD]cctv8 高清,[BD]cctv8,[BD]cctv-8,[BD]cctv8-电视剧,CCTV8HD 1080P,cc8电视剧,备用源1:CCTV8,CCTV-08 ITV,CCTV8高清
+
+CCTV-9 纪录,re:(?i)^\s*CCTV[-\s_]*0?9(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV9,CCTV9 纪录,CCTV9[1920*1080],CCTV9「IPV6」,CCTV92,CCTV950,CCTV9HD,CCTV-9HD,CCTV9-标清,CCTV-9高清,CCTV9-纪录,CCTV-9纪录ᴴᴰ,CCTV-09,CCTV-09_ITV,CCTV-09北联,CCTV-09电信,CCTV-09东联,CCTV-09高码,CCTV-09高清,CCTV-09广西,CCTV-09梅州,CCTV-09咪咕,CCTV-09汝阳,CCTV-09山东,CCTV-09上海,CCTV-09斯特,CCTV-09四川,CCTV-09太原,CCTV-09天津,CCTV-09影视,CCTV-09浙江,CCTV-09重庆,CCTV9纪录,cctv9 高清,[BD]cctv9 高清,[BD]cctv-9,[BD]cctv-9纪录,[BD]cctv9-纪录,CCTV9HD 1080P,备用源1:CCTV9,CCTV-9 纪录,CCTV-09 ITV,央视纪录,CCTV9高清
+
+CCTV-10 科教,re:(?i)^\s*CCTV[-\s_]*0?10(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV10,CCTV10 科教,CCTV10[1920*1080],CCTV-10_ITV,CCTV10「IPV6」,CCTV102,CCTV1050,CCTV10HD,CCTV-10HD,CCTV-10北联,CCTV10-标清,CCTV-10电信,CCTV-10东联,CCTV-10高码,CCTV-10高清,CCTV-10广西,CCTV10-科教,CCTV-10科教ᴴᴰ,CCTV-10梅州,CCTV-10咪咕,CCTV-10汝阳,CCTV-10山东,CCTV-10上海,CCTV-10斯特,CCTV-10四川,CCTV-10太原,CCTV-10天津,CCTV-10影视,CCTV-10浙江,CCTV-10重庆,CCTV10科教,cctv10 高清,cctv10-科教,[BD]cctv10 高清,[BD]cctv10,[BD]cctv-10,[BD]cctv10-科教,[BD]cctv-10科教,CCTV10HD 1080P,备用源1:CCTV10,CCTV-10 ITV,CCTV10高清
+
+CCTV-11 戏曲,re:(?i)^\s*CCTV[-\s_]*0?11(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV11,CCTV11 戏曲,CCTV11[1280*720],CCTV-11_ITV,CCTV11「IPV6」,CCTV1150,CCTV11HD,CCTV-11HD,CCTV-11北联,CCTV11-标清,CCTV-11电信,CCTV-11东联,CCTV-11高码,CCTV-11高清,CCTV-11广西,CCTV-11梅州,CCTV-11咪咕,CCTV-11汝阳,CCTV-11山东,CCTV-11上海,CCTV-11斯特,CCTV-11四川,CCTV-11太原,CCTV-11天津,CCTV11-戏曲,CCTV-11戏曲ᴴᴰ,CCTV-11影视,CCTV-11浙江,CCTV-11重庆,CCTV11戏曲,CCTV戏曲,CCTV-戏曲,cctv11 高清,CCTV11HD 1080P,备用源1:CCTV-11,备用源2:CCTV-11,CCTV-11 戏曲,CCTV-11 ITV,CCTV11高清
+
+CCTV-12 社会与法,re:(?i)^\s*CCTV[-\s_]*0?12(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV12,CCTV12 社会与法,CCTV-12 社会与法,CCTV-12社会与法（5.1环绕声）,CCTV12[1920*1080],CCTV-12_ITV,CCTV12「IPV6」,CCTV122,CCTV1250,CCTV12HD,CCTV-12HD,CCTV-12北联,CCTV12-标清,CCTV-12电信,CCTV-12东联,CCTV-12高码,CCTV-12高清,CCTV-12广西,CCTV-12梅州,CCTV-12咪咕,CCTV-12汝阳,CCTV-12山东,CCTV-12上海,CCTV12-社会与法,CCTV-12社会与法ᴴᴰ,CCTV-12斯特,CCTV-12四川,CCTV-12太原,CCTV-12天津,CCTV-12影视,CCTV-12浙江,CCTV-12重庆,CCTV12社会与法,cctv12 高清,cctv12-社会与法,[BD]cctv12 高清,[BD]cctv12,[BD]cctv-12社会与法,CCTV12HD 1080P,备用源1:CCTV12,备用源2:CCTV12,CCTV-12 ITV,CCTV12高清
+
+CCTV-13 新闻,re:(?i)^\s*CCTV[-\s_]*0?13(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV13,CCTV13 新闻,CCTV13[1920*1080],CCTV13「IPV6」,CCTV1350,CCTV13HD,CCTV-13HD,CCTV-13北联,CCTV13-标清,CCTV-13电信,CCTV-13东联,CCTV-13高码,CCTV-13高清,CCTV-13广西,CCTV-13梅州,CCTV-13咪咕,CCTV-13汝阳,CCTV-13山东,CCTV-13上海,CCTV-13斯特,CCTV-13四川,CCTV-13太原,CCTV-13天津,CCTV13听电视,CCTV13-新闻,CCTV-13新闻ᴴᴰ,CCTV-13影视,CCTV-13浙江,CCTV-13重庆,CCTV13新闻,cctv13 高清,[BD]cctv13,[BD]cctv-13新闻,[BD]cctv13-新闻,CCTV13HD 1080P,备用源1:CCTV13,CCTV-13 新闻,中国中央电视台新闻频道,CCTV13听,CCTV13高清
+
+CCTV-14 少儿,re:(?i)^\s*CCTV[-\s_]*0?14(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV14,CCTV14 少儿,CCTV14[1920*1080],CCTV-14_ITV,CCTV14「IPV6」,CCTV1450,CCTV14HD,CCTV-14HD,CCTV-14北联,CCTV14-标清,CCTV-14电信,CCTV-14东联,CCTV-14高码,CCTV-14高清,CCTV-14广西,CCTV-14梅州,CCTV-14咪咕,CCTV-14汝阳,CCTV-14山东,CCTV-14上海,CCTV14-少儿,CCTV-14少儿ᴴᴰ,CCTV-14斯特,CCTV-14四川,CCTV-14太原,CCTV-14天津,CCTV-14影视,CCTV-14浙江,CCTV-14重庆,CCTV14少儿,CCTV少儿,CCTV-少儿,cctv14 高清,[BD]cctv14,[BD]cctv14少儿 高清,[BD]cctv14-少儿,[BD]cctv-14少儿,CCTV14HD 1080P,备用源1:CCTV14,CCTV-14 少儿,CCTV-14 ITV,央视少儿,CCTV14高清
+
+CCTV-15 音乐,re:(?i)^\s*CCTV[-\s_]*0?15(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV15,CCTV15 音乐,CCTV-15(音乐),CCTV15[1280*720],CCTV-15_ITV,CCTV15「IPV6」,CCTV150,CCTV1550,CCTV15HD,CCTV-15HD,CCTV-15北联,CCTV15-标清,CCTV-15电信,CCTV-15东联,CCTV-15高码,CCTV-15高清,CCTV-15广西,CCTV-15梅州,CCTV-15咪咕,CCTV-15汝阳,CCTV-15山东,CCTV-15上海,CCTV-15斯特,CCTV-15四川,CCTV-15太原,CCTV-15天津,CCTV15-音乐,CCTV-15音乐ᴴᴰ,CCTV-15影视,CCTV-15浙江,CCTV-15重庆,CCTV15音乐,CCTV音乐,CCTV娱乐,CCTV-娱乐,CCTV-15 音乐,cctv-15音乐,cctv15 高清,[BD]cctv15,[BD]cctv-15音乐,[BD]cctv15-音乐,CCTV15HD 1080P,CCTV-15音乐 1080P,cc娱乐,备用源1:CCTV15,CCTV-15 ITV,CCTV15高清
+
+CCTV-16 奥林匹克,re:(?i)^\s*CCTV[-\s_]*0?16(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV16,CCTV16 4K,CCTV-16 4K,CCTV16 奥林匹克,CCTV-16 奥林匹克,CCTV-16奥林匹克（5.1环绕声）,CCTV-16奥林匹克4K（5.1环绕声）,CCTV16(4K),CCTV16[1920*1080],CCTV-16_ITV,CCTV16「IPV6」,CCTV16-4K,CCTV-16-4K,CCTV16-4K-25PHLG源,CCTV16HD,CCTV-16HD,CCTV16-奥林匹克,CCTV16奥林匹克4K,CCTV-16奥林匹克ᴴᴰ,CCTV-16北联,CCTV-16电信,CCTV-16高码,CCTV-16高清,CCTV-16梅州,CCTV-16咪咕,CCTV-16汝阳,CCTV-16太原,CCTV-16天津,CCTV-16影视,CCTV-16浙江,CCTV16体育赛事,cctv16 高清,[BD]cctv16 奥林匹克 高清,[BD]cctv16,CCTV16HD 1080P,CCTV 16 奥林匹克4k,CCTV16奥林匹克,CCTV-16 ITV,cctv16,奥林匹克
+
+CCTV-17 农业农村,re:(?i)^\s*CCTV[-\s_]*0?17(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV17,CCTV17 农业农村,CCTV-17 农业农村,CCTV-17农业农村（5.1环绕声）,CCTV17[1920*1080],CCTV-17_ITV,CCTV17「IPV6」,CCTV172,CCTV17HD,CCTV-17HD,CCTV-17北联,CCTV17-标清,CCTV-17电信,CCTV-17高码,CCTV-17高清,CCTV-17广西,CCTV-17梅州,CCTV-17咪咕,CCTV17-农业农村,CCTV-17农业农村ᴴᴰ,CCTV-17汝阳,CCTV-17上海,CCTV-17四川,CCTV-17太原,CCTV-17天津,CCTV-17影视,CCTV-17浙江,CCTV-17重庆,CCTV17农业农村,cctv17 高清,[BD]cctv17 农业农村 高清,CCTV17HD 1080P,CCTV-17-农业农村,备用源1:CCTV17,CCTV-17 ITV,CCTV17高清
+
 CCTV-4 中文国际(美洲),CCTV-4美洲,re:(?i)^\s*CCTV[-\s_]*0?4(?![0-9Kk+])[\s\S]*(?:美洲|America|Americas)[\s\S]*$,CCTV4美洲,CCTV4美洲咪咕,CCTV4中文國際美洲,CCTV4美洲HD,CCTV4中文国际美洲 1080P,cctv4美洲,CCTV-4 美洲
 CCTV-4 中文国际(欧洲),CCTV-4欧洲,re:(?i)^\s*CCTV[-\s_]*0?4(?![0-9Kk+])[\s\S]*(?:欧洲|歐洲|Europe)[\s\S]*$,CCTV4欧洲,CCTV4欧洲咪咕,CCTV4中文國際歐洲,CCTV4欧洲HD,cctv4欧洲,CCTV-4 欧洲
 cctv-4K 超高清,re:(?i)^\s*CCTV[-\s_]*0?4(?![0-9])\s*(?:[Kk]|Ｋ)\b[\s\S]*$,CCTV4K,cctv4k_10m,CCTV4K超高清,CCTV-4K超高清,CCTV-4k高码,CCTV-4K广西,CCTV-4k浙江,CCTV4K 4K,CCTV 4K,cctv-4k超高清,CCTV 4k 超高清,[BD]cctv-4k超高清,CCTV4k,CCTV4K真4K,CCTV-4K_超高清,cctv4k 10m,cctv4k
@@ -35,7 +48,9 @@ CETV-1,CETV-1 综合教育,re:(?i)^\s*CETV[-\s_]*0?1(?![0-9])[\s\S]*$,CETV1,CETV
 CETV-2,CETV-2 空中课堂,re:(?i)^\s*CETV[-\s_]*0?2(?![0-9])[\s\S]*$,CETV2,CETV2中国教育,CETV2 中国教育,中国教育2,中国教育2HD,CETV 2 中国教育,cetv2,cetv2高清,中国教育2台,中国教育二台,中国教育电视台2,教育2台,教育2HD,CETV2SD
 CETV-3,CETV-3 教育服务,re:(?i)^\s*CETV[-\s_]*0?3(?![0-9])[\s\S]*$,CETV3,CETV3中国教育,CETV3 中国教育,中国教育3,中国教育3HD,cetv3,cetv3高清,中国教育3台,中国教育三台,中国教育电视台3,教育3台,教育3HD
 CETV-4,CETV-4 职业教育,re:(?i)^\s*CETV[-\s_]*0?4(?![0-9])[\s\S]*$,CETV4,CETV4中国教育,CETV4 中国教育,中国教育4,中国教育4HD,中国教育4台,CETV4HD,CETV 4 中国教育,ce4职业教育,cetv4,cetv4高清,中国教育四台,中国教育电视台4,教育4台,教育4HD,CETV4SD
-CETV早期教育,CETV早教,早期教育,CETV 早期教育 SD
+CETV早期教育,CETV早教,早期教育,CETV 早期教育 SD,早教,早教[高清],早教 SD,CETV
+
+
 
 
 CGTN 纪录,CGTN记录,CGTN外语纪录,CGTN Documentary,CGNT 记录频道,cgtn documentary,[BD]cgtn纪录,[BD]cgtn documentary,CGTN纪录HD,CGTN纪录频道,CGNT记录频道,CGTN-外语纪录,CGTN纪录片,CGNT记录,cgtndocumentary,CGTN Documentary Channel,CCTV-9纪录国际,CCTV9纪录国际,CCTV Documentary,CCTV纪录国际,CGTN Documentary English S
@@ -59,12 +74,13 @@ CGN中文台,台湾CGN中文台,CGNTV Chinese,CGNTV_Chinese_,CGNTVChinese,CGNTV 
 中國環球電視網紀錄頻道,中國環球電視網紀錄頻道 (CGTN紀錄頻道),CGTN紀錄頻道,RTHK34,RTHK 34,RTHK-34,港台電視 34,RTHK-34高码,RTHK-34频陆,港台電視34,RTHK TV34
 CCTV兵器科技,兵器科技,CCTV兵器,CCTV-兵器科技,CCTV兵器科技HD,CCTV-Weapon & Technology,CCTVWeapon&Technology,兵器科技HD,兵器科技HD 1080P,cctv兵器科技,cc兵器科技,央视兵器科技hd,CCTV 兵器科技,CCTV-Weapon_&_Technology_,CCTV-Weapon & Technology (1080p),CCTV-Weapon_&_Technology_(1080p)
 CCTV第一剧场,第一剧场,CCTV-第一剧场,CCTV第一剧场HD,风云剧场,CCTV电影轮播,CCTV-The First Theater,CCTVTheFirstTheater,CCTV第一劇場,cctv-第一剧场,cctv第一剧场,[BD]cctv-第一剧场,[BD]cctv第一剧场,第一剧场HD,第一剧场HD 1080P,cc第一剧场,央视第一剧场hd,第一,CCTV 第一剧场,CCTV-第一剧场HD,第一.剧场,CCTV-The_First_Theater_,CCTV-The First Theater (1080p),CCTV-The_First_Theater_(1080p)
-CCTV发现之旅,发现之旅,CCTV-发现之旅,中央新影-发现之旅,发现之旅HD,发现之旅HD 1080P,cctv发现之旅,CCTV 发现之旅
 CCTV风云剧场,风云剧场,CCTV-风云剧场,CCTV风云剧场HD,风云剧场HD,风云剧场HD 1080P,cctv风云剧场,cc风云剧场,CCTV 风云剧场,风云.剧场,CCTV-Storm Theater,CCTV-Storm_Theater_,CCTV-Storm Theater (1080p),CCTV-Storm_Theater_(1080p),cctv1风云剧场
 CCTV风云音乐,风云音乐,CCTV-风云音乐,CCTV风云音乐HD,CCTV-Storm Music,CCTVStormMusic,CCTV風雲音樂,cctv-风云音乐,[BD]cctv-风云音乐,风云音乐HD,风云音乐HD 1080P,cctv风云音乐,cc风云,央视风云音乐,CCTV 风云音乐,CCTV-风云音乐HD,风云.音乐,CCTV-Storm_Music_,CCTV-Storm Music (1080p),CCTV-Storm_Music_(1080p),CCTV风云
 CCTV风云足球,风云足球,CCTV-风云足球,CCTV风云足球HD,CCTV-Storm Football,CCTVStormFootball,cctv风云足球,cctv-风云足球,风云足球HD,风云足球HD 1080P,cc风云足球,央视风云足球hd,CCTV 风云足球,风云足球频晴,CCTV-风云足球HD,风云.足球,CCTV-Storm_Football_,CCTV-Storm Football (1080p),CCTV-Storm_Football_(1080p)
 CCTV央视台球,央视台球,CCTV-央视台球,CCTV央视台球HD,CCTV-台球,央视台球HD,央视台球HD 1080P,球,cctv央视台球,cc央视球,央视台球hd,CCTV 央视台球,CCTV-Billiards,CCTV-Billiards_,CCTV-Billiards (1080p),CCTV-Billiards_(1080p)
-CCTV高尔夫·网球,高尔夫·网球,CCTV-高尔夫网球,CCTV高尔夫球,高尔夫网球,CCTV-高尔夫网琿,CCTV高尔夫网球,CCTV高尔夫网球HD,CCTV-央视高网,CCTV-Golf & Tennis,CCTVGolf&Tennis,高尔夫网球HD,高尔夫网球HD 1080P,cc高尔夫网球,CCTV 高尔夫网球,高尔网球频晴,高尔夫网球高清,CCTV-高尔夫·网球,CCTV-Golf_&_Tennis_,CCTV-Golf & Tennis (1080p),CCTV-Golf_&_Tennis_(1080p)
+CCTV高尔夫·网球,高尔夫·网球,CCTV-高尔夫网球,CCTV高尔夫球,高尔夫网球,CCTV-高尔夫网琿,CCTV高尔夫网球,CCTV高尔夫网球HD,CCTV-央视高网,CCTV-Golf & Tennis,CCTVGolf&Tennis,高尔夫网球HD,高尔夫网球HD 1080P,cc高尔夫网球,CCTV 高尔夫网球,高尔网球频晴,高尔夫网球高清,CCTV-高尔夫·网球,CCTV-Golf_&_Tennis_,CCTV-Golf & Tennis (1080p),CCTV-Golf_&_Tennis_(1080p),CCTV央视高网
+
+
 CCTV怀旧剧场,怀旧剧场,CCTV-怀旧剧场,CCTV怀旧剧场HD,CCTV怀旧剧圿,CCTV-怀旧剧圿,CCTV-Nostalgia Theater,怀旧剧场HD,怀旧剧场HD 1080P,cctv怀旧剧场,cc怀旧剧场,央视怀旧剧场hd,CCTV 怀旧剧场,CCTV-Nostalgia_Theater_,CCTV-Nostalgia Theater (1080p),CCTV-Nostalgia_Theater_(1080p)
 CCTV电视指南,电视指南,CCTV-电视指南,cctv电视指南,cc电视指南,CCTV 电视指南,电视.指南
 CCTV女性时尚,女性时尚,CCTV女性时尿,CCTV-女性时尿,CCTV-女性时尚,CCTV女性时尚HD,CCTV-Women's Fashion,女性时尚HD,女性时尚HD 1080P,cctv女性时尚,cc女性时尚,CCTV 女性时尚,女性.时尚,CCTV-Women's_Fashion_,CCTV-Women's Fashion (1080p),CCTV-Women's_Fashion_(1080p),女新时尚
@@ -73,36 +89,47 @@ CCTV央视文化精品,央视文化精品,文化精品,CCTV文化精品,CCTV-文
 CCTV卫生健康,卫生健康,百姓健康,CCTV-卫生健康,CCTV卫生与健康,CCTV-Health,cctv卫生健康,CCTV 卫生健康,CCTV-Health_,CCTV-Health (1080p),CCTV-Health_(1080p)
 游戏风云,SiTV游戏风云,CCTV-游戏风云,sitv游戏风云
 老故事,CCTV老故事,CCTV-老故事,CCTV老故亿,中央新影-老故事,中央新影-老故亿,重温经典,cctv老故事,CCTV 老故事,老故事SD
+发现之旅,CCTV-发现之旅,中央新影-发现之旅,发现之旅HD,发现之旅HD 1080P,cctv发现之旅,CCTV 发现之旅,中央新影发现之旅
 中学生,CCTV中学甿,CCTV中学生,CCTV-中学生,中央新影-中学甿,中央新影-中学生,中学生HD,cctv中学生
 梨园频道,梨园,CCTV-梨园,河南梨园
 中国交通,中国交通[高清],中国交通频道
 中国天气,中国天气[高清],CCTV-中国天气,中国天气频道
 睛彩竞技,睛彩竞技[高清],qingcaisports
 睛彩篮球,睛彩篮球[高清],qingcaibasketball
-早教,早教[高清]
+
+
 军事,军事[高清]
 地理,地理[高清]
 求索动物
 求索纪录,求索记录,求索纪录4K,求索记录(4K),求索记录4K[超清HDR],求索记录HD,求索记录HD 1080P
 求索科学
 求索生活
-爱生活,爱生活[高清]
-国学,国学[高清],国学频道
+爱生活,爱生活[高清],爱生活 SD
+
+国学频道,国学,国学[高清],国学 SD,国学 SD,河南|国学频道
+
+
+
 好学生,好学生[高清]
 环球旅游,环球旅游[高清]
-鉴赏,鉴赏[高清]
+鉴赏,鉴赏[高清],鉴赏 SD
+
 解密,解密[高清]
 精选,精选[高清],精选高清
 美人,美人[高清]
 美妆,美妆[高清]
-墨宝,墨宝[高清]
+墨宝,墨宝[高清],墨宝 SD
+
 四海钓鱼,四海钓鱼[高清]
 武术,武术[高清]
-戏曲,戏曲[高清]
+戏曲,戏曲[高清],戏曲 SD
+
 星影,星影[高清],星影高清
 足球,足球[高清]
 
-多彩文体 4K,多彩文体4K,欢笑剧场4K 4K,多彩文体4K50FPS,欢笑剧场 4K,上海欢笑剧场 4K
+多彩文体 4K,多彩文体4K,欢笑剧场4K 4K,多彩文体4K50FPS,欢笑剧场 4K,上海欢笑剧场 4K,上海欢笑剧场 4K HEVC,上海欢笑剧场4KHEVC
+
+
 
 
 
@@ -120,6 +147,10 @@ CCTV卫生健康,卫生健康,百姓健康,CCTV-卫生健康,CCTV卫生与健康
 安徽科教,安徽科教频道,安徽科技教育频道,安徽科技教育
 安徽经济生活
 安徽经视,经济生活,安徽二套,安徽经视高清,安徽经济生活频道
+安徽农村频道,Z农村频道
+安徽合肥公共,合肥公共,安徽｜合肥公共
+
+
 安徽综艺体育,综艺体育,安徽综艺·体育频道,安徽四套,安徽综艺·体育,安徽综艺,安徽综艺体育频道
 亳州新闻,亳州新闻频道,亳州电视台新闻综合频道,亳州一套,亳州电视台新闻综合
 滁州科教,滁州科教频道,滁州科教 (450p),滁州科教_(450p),滁州市广播电视台 科教频道 (400p),滁州市广播电视台_科教频道_(400p),滁州科教_,滁州市广播电视台 科教频道,滁州市广播电视台_科教频道_,Chuzhou Science & Education Channel
@@ -134,7 +165,8 @@ CCTV卫生健康,卫生健康,百姓健康,CCTV-卫生健康,CCTV卫生与健康
 六安都市生活
 合肥影院,合肥影院频道,合肥影视频道,合肥影视
 合肥教育法制,合肥教育法制频道,合肥三套
-合肥新闻综合,合肥电视台新闻综合频道,合肥一套,合肥电视台新闻综合
+安徽合肥新闻,合肥新闻综合,合肥电视台新闻综合频道,合肥一套,合肥电视台新闻综合,合肥新闻,安徽｜合肥新闻
+
 合肥财经,合肥财经频道,合肥四套
 安庆新闻综合,安庆电视台新闻综合频道,安庆一套,安庆电视台新闻综合
 宣城综合,宣城电视台新闻综合频道,宣城一套,宣城电视台新闻综合
@@ -167,37 +199,38 @@ CCTV卫生健康,卫生健康,百姓健康,CCTV-卫生健康,CCTV卫生与健康
 北京国际,北京国际频道,BRTV国际,北京对外传播频道,北京对外传播
 北京影视,b影视,北京影视频道,北京四套,北京影视高清
 北京生活,b生活,北京生活频道,北京生活高清
-北京纪实
-北京财经,北京财经频道,北京三套,北京财经高清,北京财经 [Not 24/7]
+北京优优宝贝,优优宝贝,优优宝贝,优优宝贝高清
 北京青年,北京青年频道,BRTV青年,北京青少频道,北京青少,北京青年 [Not 24/7]
 BRTV财经,BRTV财经[高清],br
 BRTV国际频道,BRTV国际频道[超清]
 BRTV纪实科教,纪实科教,BRTV纪实科教[高清],北京纪实科教频道,北京科教频道,BRTV科教,北京纪实频道,纪实科教高清,北京科教,br纪实,记实科教,BTV科教,北京纪实科教,北京|北京纪实科教
 BRTV纪实科教 8K,北京纪实科教8K,北京BRTV纪实科教8K,纪实科教8K
+BRTV卡酷少儿,北京卡酷少儿,北京卡酷,BRTV kaku少儿,卡酷动画,卡酷少儿,卡酷少儿高清,卡酷少儿HD,北京卡酷少儿HD,卡酷少儿高码,北京卡酷少儿高码,KAKU,kaku,KaKu,卡酷动画HD,BRTV卡酷少儿[高清],br卡酷,卡酷卡通,卡酷少儿卫视,北京少儿频道,北京卡通,BRTV Kaku Childrens Channel,BRTV_Kaku_Childrens_Channel,少儿卫视,卡酷动画,北京卡酷,北京卡酷少儿 SD,卡酷,BTV卡酷,BRTV Kaku Childrens Channel,北京KAKU少儿,KAKU少儿
 
-
-
+BRTV新闻,北京新闻,BRTV新闻[高清],北京新闻频道,北京新闻高清
+BRTV影视,br影视,BRTV影视[高清],BTV影视
+BRTV体育休闲,BRTV体育休闲[高清]
 
 
 BRTV生活,BRTV生活[高清],br生活,BTV生活
-BRTV文艺,北京文艺,BRTV文艺[高清],br文艺,b文艺,北京文艺频道,北京二套,北京文艺高清,北京文艺卡酷，BTV文艺
+BRTV文艺,北京文艺,BRTV文艺[高清],br文艺,b文艺,北京文艺频道,北京二套,北京文艺高清,北京文艺卡酷,BTV文艺
 
 
 
-BRTV新闻,北京新闻,BRTV新闻[高清],北京新闻频道,北京新闻高清
+
 房山电视台,房山电视台[高清],房山新闻综合频道,房山台,房山新闻综合,房山电视台 (576p),Fangshan TV,房山电视台_(576p),房山电视台_
 门头沟电视台,门头沟电视台[高清],门头沟新闻综合频道,门头沟台,门头沟新闻综合
 密云电视台,密云电视台[高清],密云新闻综合频道,密云台,密云新闻综合
 平谷融媒,平谷融媒[高清]
 通州融媒,通州融媒[高清]
-北京卡酷少儿,BRTV卡酷少儿,北京卡酷,BRTV kaku少儿,卡酷动画,卡酷少儿,卡酷少儿高清,卡酷少儿HD,北京卡酷少儿HD,卡酷少儿高码,北京卡酷少儿高码,KAKU,kaku,KaKu,卡酷动画HD,BRTV卡酷少儿[高清],br卡酷,卡酷卡通,卡酷少儿卫视,北京少儿频道,北京卡通,BRTV Kaku Childrens Channel,BRTV_Kaku_Childrens_Channel,少儿卫视,卡酷动画,北京卡酷,北京卡酷少儿 SD,卡酷,BTV卡酷,BRTV Kaku Childrens Channel
 
 
 
 
 
-BRTV影视,br影视
-BRTV体育休闲,BRTV体育休闲[高清]
+
+
+
 大兴电视台,大兴新闻综合频道,大兴台,大兴新闻综合
 平谷电视台,平谷新闻综合频道,平谷台,平谷新闻综合
 延庆电视台,延庆新闻综合频道,延庆台,延庆新闻综合
@@ -218,10 +251,12 @@ BRTV体育休闲,BRTV体育休闲[高清]
 重庆时尚购物,Chongqing Fashion Shopping Channel
 重庆汽摩,重庆汽摩频道,汽车摩托频道,汽车摩托,重庆汽摩SD
 重庆生活资讯
-重庆社会与法
-重庆移动
-重庆红叶
-重庆红岩文化
+重庆社会与法,重庆社会与法高清
+重庆移动,重庆移动高清
+重庆少儿,重庆少儿高清,重庆少儿频道
+重庆红叶,重庆红叶高清
+重庆红岩文化,重庆红岩文化高清
+
 万州综合,万州电视台综合频道,万州电视台综合
 北碚综合,北碚电视台综合频道,北碚电视台综合,北碚综合 (576p) [Not 24/7]
 南川新闻综合,南川电视台新闻综合频道,南川电视台新闻综合,南川新闻综合 (360p),南川新闻综合_(360p),南川新闻综合_
@@ -235,6 +270,9 @@ BRTV体育休闲,BRTV体育休闲[高清]
 铜梁综合,铜梁电视台综合频道,铜梁电视台综合
 
 东南卫视,福建东南卫视,東南衛視,东南卫视高清,东南卫视 高清,东南卫视 8m1080,[BD]东南卫视高清,[BD]东南卫视 8m1080,[BD]东南卫视 高清,东南卫视HD,[BD]东南卫视,东南卫视高清 1080P,东南卫视HD 1080P,福建卫视,东南卫视频晴,东南卫视HEVC,东南卫视_HEVC,备用源1:东南卫视,东南卫视SD
+福州都市生活,福州都市生活频道,福州广播电视台都市生活频道
+
+
 厦门卫视,厦门卫视hd,厦门卫视高清,厦门卫视频晴,厦门卫视SD
 海峡卫视,福建海峡卫视,海峡卫视高清,海峡卫视频晴,备用源1:海峡卫视,备用源2:海峡卫视,备用源3:海峡卫视
 福建文体,福建体育,福建体育频道,福建体育高清,福建体育频晴
@@ -242,7 +280,7 @@ BRTV体育休闲,BRTV体育休闲[高清]
 福建乡村振兴
 福建公共,福建公共频道,福建公共高清,福建公共频晴
 福建少儿,福建少儿频道,福建青少频道,福建少儿高清,福建青少
-福建教育
+福建教育电视台,福建教育,
 福建新闻,福建综合,福建,福建新闻频道,福建新闻频道高清,福建新闻频晴,福建电视台综合频道,福建一套,FJTV-1,福建综合高清,福建综合频晴,福建电视台综合
 福建旅游,福建旅游频道,福建文旅频道,福建旅游高清,福建文旅频晴,福建文旅
 福建电视剧,电视剧,福建电视剧频道,福建影视频道,福建电视剧高清,福建影视
@@ -330,7 +368,7 @@ BRTV体育休闲,BRTV体育休闲[高清]
 广东卫视 4K,广东卫视4K,广东卫视4k,广东卫视4K 4K,广东卫视4K-25P,广东卫视4K25,广东卫视4K50,广东卫视 4K HEVC HDR
 
 深圳卫视,深圳卫视(4K),深圳衛視,深圳卫视高清,深圳卫视 高清,深圳卫视 8m1080,[BD]深圳卫视高清,[BD]深圳卫视 8m1080,[BD]深圳卫视 高清,深圳卫视HD,[BD]深圳卫视,深圳卫视hd,深圳卫视频晴,深圳卫视HEVC,深圳卫视_HEVC,备用源1:深圳卫视,Shenzhen Satellite TV,Shenzhen_Satellite_TV_,Shenzhen Satellite TV (2160p),Shenzhen_Satellite_TV_(2160p),深圳卫视SD,深圳卫视咪咕
-大湾区卫视,re:(?i)^\s*(?:大湾区|大灣區)卫视[\s\S]*$,大湾区卫视高清,大湾区卫视HD,大湾区卫视hd,大湾区卫视卫视高清,大湾区海外版,大湾区卫视(珠江),南方卫视上星版,大湾区卫视频晴,备用源1:大湾区卫视
+大湾区卫视,re:(?i)^\s*(?:大湾区|大灣區)卫视[\s\S]*$,大湾区卫视高清,大湾区卫视HD,大湾区卫视hd,大湾区卫视卫视高清,大湾区海外版,大湾区卫视(珠江),南方卫视上星版,大湾区卫视频晴,备用源1:大湾区卫视,深圳卫视4K50FPS
 深圳卫视 4K,深圳卫视4K,深圳卫视4k,深圳卫视4K 4K,深圳卫视4K-25P,深圳卫视4K25,深圳卫视4K50,深圳卫视 4K HEVC HDR
 
 南方卫视,广东南方卫视
@@ -342,7 +380,9 @@ BRTV体育休闲,BRTV体育休闲[高清]
 广东4K,4k,广东 4k,广东4K超高清频道,广东4K综艺频道,广东4K频道,广东4k,广东4K超高清,广东4K综艺,4K超清[超清],4K,广东4K超
 广东公共,广东公共频道
 广东国际
-广东少儿,广东少儿频道,广东青少频道,广东少儿频晴,广东青少
+广东五华,五华台
+广东少儿,广东少儿频道,广东青少频道,广东少儿频晴,广东青少,南方五
+广东开平生活,开平生活,开平综合
 广东影视,广东影视频道,广东影视高清,广东影视频晴,​广东影视
 广东文化,广东文化频道,广东文旅频道,广东文旅
 广东移动
@@ -372,7 +412,7 @@ BRTV体育休闲,BRTV体育休闲[高清]
 佛山顺德,佛山顺德频道,顺德电视台
 南方影视
 南方经济
-岭南戏曲,岭南
+广东岭南戏曲,岭南戏曲,岭南,
 广州法治,广州电视台法治频道,广州法务频道,广州电视台法治,广州法务
 惠州1
 惠州2
@@ -404,7 +444,7 @@ BRTV体育休闲,BRTV体育休闲[高清]
 湛江公共,湛江公共频道
 湛江新闻综合,湛江综合,湛江新闻综合频道,湛江新闻频道,湛江新闻,湛江电视台综合频道,湛江一套,湛江电视台综合
 潮安综合,潮安
-潮州公共,潮州公共频道,Chaozhou Public Channel
+广东潮州公共,潮州公共频道,Chaozhou Public Channel,潮州公共
 潮州民生
 潮州综合,潮州,潮州电视台综合频道,潮州一套,潮州电视台综合
 珠海1
@@ -505,7 +545,7 @@ BRTV体育休闲,BRTV体育休闲[高清]
 河北卫视,河北卫视[高清],河北衛視,河北卫视高清,河北卫视 高清,河北卫视 8m1080,[BD]河北卫视高清,[BD]河北卫视 8m1080,[BD]河北卫视 高清,河北卫视HD,[BD]河北卫视,河北卫视hd,河北卫视频晴,备用源1:河北卫视,备用源2:河北卫视,Hebei TV (2160p),Hebei TV,Hebei_TV_(2160p),河北卫视SD,Hebei_TV_
 河北兴隆综合,兴隆综合,河北｜兴隆综合,兴隆电视台
 河北4K,河北 4K,河北4K超高清频道,河北4K超高清
-河北三农
+河北三农,三农
 河北公共,河北公共频道,河北公共高清
 河北农民,河北农民频道,河北对农频道,备用源1:河北农民,河北对农
 河北少儿,河北少儿频道,河北少儿科教
@@ -566,6 +606,7 @@ BRTV体育休闲,BRTV体育休闲[高清]
 霸州新闻,霸州电视台新闻频道,霸州电视台新闻
 青县新闻,青县电视台新闻频道,青县电视台新闻
 
+
 河南卫视,河南卫视[高清],河南卫视-NPTV,💚河南卫视,河南衛視,河南卫视高清,河南卫视 高清,河南卫视 8m1080,[BD]河南卫视高清,[BD]河南卫视 8m1080,[BD]河南卫视 高清,河南卫视HD,[BD]河南卫视,河南卫视hd,河南卫视频晴,备用源1:河南卫视,备用源2:河南卫视,河南卫视SD,河南卫视咪咕
 黄河卫视,黄河
 河南乡村
@@ -576,7 +617,7 @@ BRTV体育休闲,BRTV体育休闲[高清]
 河南新农村,新农村
 河南新闻,河南新闻频道
 河南民生,民生频道
-河南法治
+河南法治,河南法治频道,法治频道
 河南电视剧
 河南移动戏曲,移动戏曲,移动
 河南都市,都市频道
@@ -745,6 +786,7 @@ BRTV体育休闲,BRTV体育休闲[高清]
 湖北影视,hubeifilm,湖北影视频道
 湖北教育,hubeieducation,湖北教育频道
 湖北生活,湖北生活台
+湖北精彩影视,精彩影视,精彩影视高清
 湖北经济
 湖北经视,hubeieconomictv,湖北经济视界
 湖北综合,hubeicomprehensive,湖北新闻综合,湖北综合频道
@@ -814,7 +856,8 @@ BRTV体育休闲,BRTV体育休闲[高清]
 黄石都市,huangshicity,黄石都市频道
 
 湖南卫视,湖南卫视4K,湖南卫视4K25,湖南卫视4K50,湖南卫视-NPTV,💚湖南卫视,湖南衛視,湖南卫视高清,湖南卫视 高清,湖南卫视 8m1080,[BD]湖南卫视高清,[BD]湖南卫视 8m1080,[BD]湖南卫视 高清,湖南卫视HD,[BD]湖南卫视,湖南卫视4k,湖南卫视4K 4K,湖南卫视4K50P,湖南卫视hd,芒果台,湖南卫视频晴,湖南卫视HEVC,湖南卫视_HEVC,备用源1:湖南卫视,备用源2:湖南卫视,Hunan TV (2160p),Hunan_TV_(2160p),湖南卫视SD,湖南卫视咪咕,Hunan TV,Hunan_TV_
-湖南卫视 4K,湖南卫视4K,湖南卫视 4K HEVC HDR
+湖南卫视 4K,湖南卫视4K,湖南卫视 4K HEVC HDR,湖南卫视4K50FPS
+
 
 
 湖南卫视国际
@@ -822,7 +865,7 @@ BRTV体育休闲,BRTV体育休闲[高清]
 湖南国际,湖南国际频道,湖南国际高清
 湖南娱乐,湖南娱乐频道,湖南娱乐高清
 湖南快乐垂钓,快乐垂钓
-湖南教育,湖南教育电视台,湖南教育台,湖南教育频道
+湖南教育台,湖南教育,湖南教育电视台,湖南教育频道
 湖南爱晚,湖南爱晚频道,湖南老年频道,湖南老年
 湖南电影,湖南电影频道,潇湘电影频道,潇湘电影
 湖南电视剧,湖南电视剧频道,湖南电视剧高清
@@ -920,10 +963,11 @@ BRTV体育休闲,BRTV体育休闲[高清]
 龙井综合,龙井电视台
 
 江苏卫视,江苏卫视(4K),江苏卫视[超清HDR],江苏卫视-NPTV,江蘇衛視,江苏卫视高清,江苏卫视 高清,江苏卫视 8m1080,江蘇衛視(B),[BD]江苏卫视高清,[BD]江苏卫视 8m1080,[BD]江苏卫视 高清,江苏卫视HD,[BD]江苏卫视,江苏卫视hd,荔枝台,江苏卫视频晴,江苏卫视HEVC,江苏卫视_HEVC,备用源1:江苏卫视,备用源2:江苏卫视,Jiangsu Satellite TV,江苏卫视SD,江苏卫视咪咕
-江苏卫视 4K,江苏卫视4K,江苏卫视4k,江苏卫视4K 4K,江苏卫视4K50P,江苏卫视4K25,江苏卫视4K50,江苏卫视 4K HEVC HDR
+江苏卫视 4K,江苏卫视4K,江苏卫视4k,江苏卫视4K 4K,江苏卫视4K50P,江苏卫视4K25,江苏卫视4K50,江苏卫视 4K HEVC HDR,江苏卫视4K50FPS
 
 
 
+江苏优漫卡通,优漫卡通频道,优漫卡通
 江苏综艺,江苏综艺频道,江苏二套,江苏综艺高清,江苏综艺 (576p) [Not 24/7]
 江苏体育休闲,江苏休闲,体育休闲,江苏体育频道,江苏休闲频道,江苏体育休闲高清,江苏体育,江苏体育 (576p),江苏体育_(576p),江苏体育_
 江苏公共新闻,江苏公共,公共新闻,江苏公共频道,江苏公共新闻高清,Jiangsu Public & News Channel,Jiangsu_Public_&_News_Channel,江苏公共 (576p),江苏公共_(576p),江苏公共_
@@ -1194,13 +1238,15 @@ BRTV体育休闲,BRTV体育休闲[高清]
 黄南新闻综合,黄南电视台新闻综合频道,黄南一套,黄南电视台新闻综合
 
 山东卫视,山东卫视[超清HDR],山东卫视-NPTV,💚山东卫视,山東衛視,山东卫视高清,山东卫视 高清,山东卫视 8m1080,[BD]山东卫视高清,[BD]山东卫视 8m1080,[BD]山东卫视 高清,山东卫视HD,[BD]山东卫视,山东卫视hd,山东卫视频晴,山东卫视HEVC,山东卫视_HEVC,备用源1:山东卫视,Shandong Satellite TV,山东卫视SD,山东卫视咪咕
-山东卫视 4K,山东卫视4K,山东卫视4k,山东卫视4K 4K,山东卫视4K50P,山东卫视4K25,山东卫视4K50,山东卫视 4K HEVC HDR
+山东卫视 4K,山东卫视4K,山东卫视4k,山东卫视4K 4K,山东卫视4K50P,山东卫视4K25,山东卫视4K50,山东卫视 4K HEVC HDR,山东卫视4K50FPS
+
 
 山东教育卫视,教育卫视,山东教育电视台,山东教育卫视高清,山东教育卫视频晴,山东教育卫视SD
 青岛卫视,qingdaotv,青岛卫视高清
 山东体育,山东体育_,山东体育 (1080p) [Geo-blocked],山东体育 (1080p),山东体育_(1080p)
 山东体育休闲,山东休闲
-山东公共
+山东公共,
+
 山东农科,山东农科_,山东农科 (406p) [Geo-blocked],山东农科 (406p),山东农科_(406p)
 山东少儿,山东少儿_,山东少儿 (406p) [Geo-blocked],山东少儿 (406p),山东少儿_(406p)
 山东影视
@@ -1260,10 +1306,10 @@ TATV4,tatv4,泰安4台
 青州文化旅游
 青州综合,青州综合频道
 
-东方卫视,东方卫视(4K),東方衛視,东方卫视高清,东方卫视 高清,东方卫视 8m1080,[BD]东方卫视高清,[BD]东方卫视 8m1080,[BD]东方卫视 高清,东方卫视HD,[BD]东方卫视,东方卫视高清 1080P,东方卫视HD 1080P,东方卫视hd,番茄台,东方卫视频晴,东方卫视HEVC,东方卫视_HEVC,备用源1:东方卫视,备用源2:东方卫视,Dragon TV,东方卫视SD,东方卫视咪咕,东方卫视上海
-
-东方卫视 4K,东方卫视4k,东方卫视4K 4K,东方卫视4K50P,东方卫视4K25,东方卫视4K50,东方卫视 4K HEVC HDR
+东方卫视,东方卫视(4K),東方衛視,东方卫视高清,东方卫视 高清,东方卫视 8m1080,[BD]东方卫视高清,[BD]东方卫视 8m1080,[BD]东方卫视 高清,东方卫视HD,[BD]东方卫视,东方卫视高清 1080P,东方卫视HD 1080P,东方卫视hd,番茄台,东方卫视频晴,东方卫视HEVC,东方卫视_HEVC,备用源1:东方卫视,备用源2:东方卫视,Dragon TV,东方卫视SD,东方卫视咪咕,东方卫视上海,上海东方卫视
+东方卫视 4K,东方卫视4k,东方卫视4K 4K,东方卫视4K50P,东方卫视4K25,东方卫视4K50,东方卫视 4K HEVC HDR,东方卫视4K50FPS
 东方卫视国际频道,东方卫视国际,东方国际,Dragon TV International,Dragon TV International (480p) [Geo-blocked],Dragon_TV_International
+
 上海外语,ICS,ICS Shanghai
 上海教育,上海教育台,上海教育电视台,上海教视,上海教育频道,Shanghai Education Television Station,Shanghai_Education_Television_Station
 上海新闻综合,上海新闻,上海,上海电视台新闻频道,上海电视台新闻
@@ -1277,7 +1323,8 @@ TATV4,tatv4,泰安4台
 上海都市频道,上海都市,上海都市HD
 上视外语频道
 上视新闻频道
-五星体育频道,五星体育
+上海五星体育,五星体育频道,五星体育,五星
+
 嘉定电视台,嘉定新闻综合频道,嘉定新闻综合
 金山电视台,金山新闻综合频道,金山新闻综合
 
@@ -1466,7 +1513,8 @@ TATV4,tatv4,泰安4台
 黄龙综合,黄龙电视台
 
 四川卫视,四川卫视4K,四川卫视4K25,四川卫视4K50,四川卫视-NPTV,四川衛視,四川卫视高清,四川卫视 高清,四川卫视 8m1080,[BD]四川卫视高清,[BD]四川卫视 8m1080,[BD]四川卫视 高清,四川卫视HD,[BD]四川卫视,四川卫视4k,四川卫视4K 4K,四川卫视4K50P,四川卫视hd,四川卫视频晴,四川卫视SD
-四川卫视 4K,四川卫视 4K HEVC HDR,四川卫视4K
+四川卫视 4K,四川卫视 4K HEVC HDR,四川卫视4K,四川卫视4K50FPS,四川卫视4K超高清SDR
+
 
 
 康巴卫视,四川康巴卫视,康巴卫视hd,康巴卫视高清,康巴藏语卫视,康巴卫视频晴,Kangba TV
@@ -1477,8 +1525,26 @@ TATV4,tatv4,泰安4台
 四川影视文艺,影视文艺,四川影视文艺频道,四川四套
 四川文化旅游,文化旅游,四川文旅频道,四川二套,四川文旅
 四川新闻,四川新闻频道,四川新闻高清
-四川科教,四川科教频道,四川科技教育频道,四川科技教育
+四川科教,四川科教频道,四川科技教育频道,四川科技教育,SCTV科教
 四川经济,四川经济频道,四川三套
+四川金川乡村,金川乡村,金川电视台乡村频道,金川电视台乡村,四川|金川乡村,JC乡村频道,金川乡村频道
+
+金川新闻综合,金川综合,金川新闻综合频道,金川电视台
+CDTV1,cdtv1,成都1台
+CDTV2,cdtv2,成都2台
+CDTV3,cdtv3,成都3台
+CDTV4,cdtv4,成都4台
+CDTV5,cdtv5,成都5台
+CDTV6,cdtv6,成都6台
+SCTV1,sctv1,四川1台
+SCTV2,sctv2,四川2台
+SCTV3,sctv3,四川3台
+SCTV4,sctv4,四川4台
+SCTV5,sctv5,四川5台
+SCTV7,sctv7,四川7台
+SCTV8,sctv8,四川8台
+SCTV9,sctv9,四川9台
+
 万源新闻综合,万源电视台新闻频道,万源电视台新闻
 三台电视一套,三台电视台一套
 中江新闻综合,中江电视台新闻频道,中江电视台新闻
@@ -1667,6 +1733,9 @@ ARIRANG阿里郎频道,arirang阿里郎,韩国阿里郎
 汉语体育健康,汉语健康
 汉语经济生活
 玛纳斯综合,玛纳斯电视台
+新疆石河子教育,新疆｜石河子教育,石河子教育,新疆｜兵团八师石河子教育
+
+
 石河子影视文体,石河子电视台影视文体频道,石河子电视台影视文体
 石河子新闻综合
 维吾尔语新闻综合,维吾尔语
@@ -1724,7 +1793,8 @@ ARIRANG阿里郎频道,arirang阿里郎,韩国阿里郎
 麻栗坡电视台,麻栗坡新闻综合频道,麻栗坡新闻综合
 
 浙江卫视,浙江卫视(4K),浙江卫视-NPTV,浙江衛視,浙江卫视高清,浙江卫视 高清,浙江卫视 8m1080,[BD]浙江卫视高清,[BD]浙江卫视 8m1080,[BD]浙江卫视 高清,浙江卫视HD,[BD]浙江卫视,浙江卫视hd,蓝莓台,浙江卫视频晴,浙江卫视HEVC,浙江卫视_HEVC,备用源1:浙江卫视,Zhejiang Satellite TV,Zhejiang_Satellite_TV,浙江卫视SD,浙江卫视咪咕
-浙江卫视 4K,浙江卫视4K,浙江卫视4k,浙江卫视4K 4K,浙江卫视4K50P,浙江卫视4K25,浙江卫视4K50,浙江卫视 4K HEVC HDR
+浙江卫视 4K,浙江卫视4K,浙江卫视4k,浙江卫视4K 4K,浙江卫视4K50P,浙江卫视4K25,浙江卫视4K50,浙江卫视 4K HEVC HDR,浙江卫视4K50FPS
+
 
 宁波卫视,ningbotv,宁波卫视高清
 浙江｜开化国家公园,开化国家公园,开化国家公园频道
@@ -1763,7 +1833,8 @@ ARIRANG阿里郎频道,arirang阿里郎,韩国阿里郎
 乐清新闻综合,乐清电视台
 云和新闻综合,云和电视台,备用源1:云和新闻综合
 仙居新闻综合,仙居电视台
-余姚姚江文化,余姚姚江文化频道,余姚姚江文化 (576p),余姚姚江文化_(576p),余姚姚江文化 (576p) [Not 24/7],余姚姚江文化_
+余姚姚江文化,余姚姚江文化频道,余姚姚江文化 (576p),余姚姚江文化_(576p),余姚姚江文化 (576p) [Not 24/7],余姚姚江文化_,姚江文化
+
 余姚新闻综合,余姚电视台
 兰溪新闻综合,兰溪电视台
 台州公共,台州公共频道
@@ -1861,6 +1932,8 @@ BesTV4K记录BesTV 4K记录
 至臻视界,咪咕视频4K-2
 
 爱上 4K,爱上4K,爱上4K 4K,爱上4K HEVC
+爱电影,爱电影(轮播频道)
+
 CHC动作电影,CHC動作電影,chc动作电影,[BD]chc动作电影,CHC动作电影HD,CHC动作影院高清,动作
 CHC家庭影院,chc家庭影院,[BD]chc家庭影院,CHC家庭影院HD,CHC高清影院高清,chc家庭,家庭影院
 CHC影迷电影,CHC影迷電影,chc影迷电影,[BD]chc影迷电影,[BD]chc电影,CHC影迷电影HD,chc,影迷电影
@@ -1875,7 +1948,42 @@ BesTV 4K 电影,BesTV4K电影,BesTV4K电影 4K,BesTV 4K电影,BesTV电影 4K,
 BesTV 4K 动画,BesTV4K动画,BesTV 4K动画,BesTV动画 4K
 
 
+IPTV5+,iptv5⁺
+IPTV6+,iptv6⁺
+IPTV法治,ip法治,IPTV 法治 SD
 
+IPTV经典电影,iptv经典电影
+IPTV魅力时尚,iptv魅力时尚,魅力时尚(轮播频道),华数魅力时尚
+
+
+IPTV热播剧场,iptv热播剧场,IPTV热播剧,华数热播剧场,热播剧场,热播剧场[高清]
+IPTV动作影院,动作影院,动作影院(轮播频道),动作影院[高清],华数动作影院
+IPTV喜剧影院,喜剧影院,喜剧影院(轮播频道),华数喜剧影院,喜剧影院,喜剧影院[高清]
+IPTV武侠剧场,武侠剧场,武侠剧场(轮播频道),武侠剧场,武侠剧场[高清]
+
+IPTV光影,光影(轮播频道),光影,光影高清,
+IPTV城市剧场,城市剧场,城市剧场(轮播频道),城市剧场[高清],华数城市剧场
+
+
+IPTV少儿动画,iptv少儿动画
+IPTV相声小品,ip相声小品
+IPTV野外,ip野外
+IPTV导视,IPTV 导视,导视
+IPTV谍战剧场,IPTV 谍战剧场,谍战剧场
+IPTV 法治 SD
+高网
+魅力足球,魅力足球高清,上海魅力足球
+动画,动画(轮播频道),动画高清,华数动画
+爱综艺,爱综艺(轮播频道)
+点播,
+和美乡途轮播台
+
+
+
+
+
+
+劲爆体育,sitv劲爆体育,劲爆体育高清
 
 iHOT爱电竞,爱电竞,IHOT爱电竞,iHOT 爱电竞,IHOT 爱电竞,ihot爱电竞
 iHOT爱谍战,IHOT爱谍战,iHOT 爱谍战,IHOT 爱谍战,爱谍战,ihot爱谍战
@@ -2022,9 +2130,8 @@ NewTV中国功夫,NEWTV中国功夫,中国功夫,newtv中国功夫
 *HOY 國際財經台,HOY 國際財經台,*HOY 国际财经台,HOY 国际财经台,HOY国际财经台
 *HOY TV,HOY TV
 *HOY 資訊台,HOY 資訊台,*HOY 资讯台,HOY 资讯台,HOY资讯台
-三立财经新闻台,三立财经新闻,三立财经新闻台inews
-三立都会台,三立都会,三立都会频晴,三立综合频晴,三立台湾频陆,三立戏剧频陆,三立综合频陆,三立都会频道,三立綜合台,SET Metro,三立都會台,SET Taiwan,三立台灣台,三立台灣,三立都会频陆,三立綜合,三立台湾频晴,三立戏剧频晴
-三立国际,三立国际台
+三立财经新闻台,三立财经新闻,三立财经新闻台inews客台
+
 三立iNEWS,三立新闻2台,三立INEWS
 三立台湾台,三立台湾
 三立戏剧,三立戏剧台
@@ -2041,7 +2148,7 @@ TVB1,TVB 1
 TVBPEARL,bpearl
 TVBS,tvbs,台湾TVBS,TVBS HD,Tvbs_HD频陆,Tvbs
 TVBS欢乐台,tvbs欢乐,tvbs欢乐台
-TVBS精采台,tvbs精采台,TVBS精采,TVBS 精采台,tvbs精彩台,Tvbs精彩台,TVBS-精彩台,tvbs精采频晴,tvbs精采
+,tvbs精采台,TVBS精采,TVBS 精采台,tvbs精彩台,Tvbs精彩台,TVBS-精彩台,tvbs精采频晴,tvbs精采
 TVBS台剧台,bs剧
 TVBS新闻,TVBS-Asia,TVBS网路新闻,tvbs新闻频晴,TVBS新闻频陆,tvbs新闻4Gtv,TVBS Asia,TVBS_Asia_,TVBS Asia (1080p),TVBSNEWS,TVBS ASIA,TVBS News
 TVBS新闻台,tvbs新闻,tvbs新闻台
@@ -2221,12 +2328,7 @@ Caccia e Pesca,CacciaePesca
 
 
 CBEEBIES,cbeebies
-CDTV1,cdtv1,成都1台
-CDTV2,cdtv2,成都2台
-CDTV3,cdtv3,成都3台
-CDTV4,cdtv4,成都4台
-CDTV5,cdtv5,成都5台
-CDTV6,cdtv6,成都6台
+
 
 Channel V,频道V,卫视音乐台,Channel [V],Channel[V]
 CinemaWorld,cinemaworld
@@ -2332,38 +2434,6 @@ IBS茨城放送,ibs茨城放送
 ids TV 4K,ids TV(4K)
 INTERFM,interfm
 INULTRA,inultra
-IPTV5+,iptv5⁺
-IPTV6+,iptv6⁺
-IPTV法治,ip法治,IPTV 法治 SD
-
-IPTV经典电影,iptv经典电影
-IPTV魅力时尚,iptv魅力时尚,魅力时尚(轮播频道),华数魅力时尚
-
-
-IPTV热播剧场,iptv热播剧场,IPTV热播剧,华数热播剧场
-IPTV少儿动画,iptv少儿动画
-IPTV相声小品,ip相声小品
-IPTV野外,ip野外
-IPTV导视,IPTV 导视,导视
-IPTV谍战剧场,IPTV 谍战剧场
-IPTV 法治 SD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 J2,bj2,j2,tvbj2
 J:COMチャンネル东京,j:comチャンネル东京
@@ -2479,14 +2549,7 @@ ROCK Action,rockaction
 ROCK综艺娱乐,rock娱乐
 
 SBN全球财经台,sbn全球
-SCTV1,sctv1,四川1台
-SCTV2,sctv2,四川2台
-SCTV3,sctv3,四川3台
-SCTV4,sctv4,四川4台
-SCTV5,sctv5,四川5台
-SCTV7,sctv7,四川7台
-SCTV8,sctv8,四川8台
-SCTV9,sctv9,四川9台
+
 SET iNews,台湾SET iNews,SETiNews
 Sky News,skynews,天空新闻
 Smart知识,smartknowledge,smart知识
@@ -2659,14 +2722,16 @@ Z频道,zchannel,z频道
 亚洲美食频道,亚洲美食,台湾亚洲美食频道,Asian Food Network,AFN Taiwan,亞洲美食頻道,AsianFoodNetwork,亚洲美食频晴
 京视剧场
 人间卫视,人间卫视频陆,人间卫视频晴,Beautiful Life,台湾Beautiful Life电视,Beautiful Life TV,Beautiful_Life_TV,BeautifulLifeTV
-优优宝贝
-优购物
+
+
+优购,
 佛卫慈悲台,佛卫慈悲
 信吉电视台
 信吉艺文台HD,信吉艺文
 信大电视台,信大电视
 先锋乒羽,湖南先锋乒羽
-光影
+
+
 全大电视台,全大电视
 全民热练
 全纪实
@@ -2684,11 +2749,12 @@ Z频道,zchannel,z频道
 创世电视,creationtv,香港创世电视,Creation TV,創世電視,CreationTV
 力量影院
 功夫台,功夫频道,功夫衛視,无线功夫台
-动作影院
+
+
+
 动感音乐
 动物星球频道,动物星球
-动画
-劲爆体育,sitv劲爆体育,劲爆体育高清
+
 半岛国际新闻台,半岛国际
 半岛电视台英语频道,半岛电视英语
 半岛英语新闻台Al Jazeera English,半岛英语aljazeeraenglish
@@ -2723,12 +2789,16 @@ Z频道,zchannel,z频道
 咪咕24小时体育,咪咕24小时
 咪咕综合体育,咪咕
 咪咕足球
-喜剧影院
+
+
+
+
 国兴卫视
 国学苑
 国家地理野生频道,国家地理野生,Nat Geo Wild,国家地理野生台,国家地理野生动物频道,野生生物纪实,National Geographic Wild,NatGeo Wild HD,Natgeo Wild,National Geographic Wild HD,National_Geographic_Wild_,National_Geographic_Wild_HD_,国家地理野生动物,National Geographic Wild (720p),National Geographic Wild (1080p),National Geographic Wild HD (1080p),National Geographic Wild (1080p) [Geo-blocked]
 国家地理频道(台湾),国家地理频道台湾
-城市剧场
+
+
 壹电视新闻台
 壹电视资讯综合台,壹电视资讯
 外汇理财
@@ -2752,6 +2822,7 @@ Z频道,zchannel,z频道
 娱乐新闻台,娱乐,TVB 娱乐新闻台,無綫娛樂新聞台,TVB娛樂新聞台,无线娱乐Pdtv,无线娱乐频陆,无线娱乐新闻台,TVB Entertainment News,TVB娱乐新闻,TVB娱乐新闻台,无线娱乐台,无线娱乐频晴,无线娱乐
 宠物频道,petchannel
 客台,客家电视,客家電視台,Hakka TV,HakkaTV,Hakka_TV,客家电视频晴
+
 客家电视台,客家台
 客家生活
 家家购物
@@ -2783,7 +2854,7 @@ Z频道,zchannel,z频道
 收藏天下
 文物宝库,河南文物宝库
 新娱乐
-新片放映厅
+新片放映厅,
 新视觉,sitv新视觉,新视觉高清,新视觉体育,新视觉英超频道,新视觉高清频道,新视觉英超
 无线卫星亚洲台,无线卫星亚洲
 无线卫星新闻台,无线卫星
@@ -2811,7 +2882,8 @@ Z频道,zchannel,z频道
 欧美影院
 欧美电影,欧美
 歌手2024
-武侠剧场
+
+
 汽摩
 汽车,汽车频道
 沙湾综合,沙湾电视台
@@ -2859,7 +2931,7 @@ Z频道,zchannel,z频道
 篮球
 粤语片台,粤语片,香港粤语片台,Classic Movies,粵語片台,ClassicMovies
 精品剧场
-精彩影视
+
 红色轮播
 纯享4K,纯享
 经典剧场
@@ -2881,7 +2953,7 @@ Z频道,zchannel,z频道
 象山新闻综合,象山电视台,象山综合
 象视界
 贡山综合,贡山电视台
-财富天下,江苏财富天下
+财富天下,江苏财富天下,江苏|财富天下,财富天下 SD
 财经资讯台,TVB財經資訊台,無綫財經資訊台,无线财经体育资讯台,TVB Finance Sports & Information Channel,TVB Finance Channel,TVB Finance & Information Channel,無綫財經體育資訊台,TVB Finance,TVB Finance (Sports & Information Channel)
 资讯频道,澳门澳门资讯频道,TDM Information,澳門資訊頻道,TDMInformação,澳门资讯频道,TDMInformation,澳门资讯
 车迷频道,车迷
@@ -2896,16 +2968,13 @@ Z频道,zchannel,z频道
 重广融媒
 重视卫视,重视
 金光布袋戏,金光布袋戲
-金川乡村,金川电视台乡村频道,金川电视台乡村
-金川新闻综合,金川综合,金川新闻综合频道,金川电视台
+
+
 金海湖电视台,金海湖频道
 金色学堂,sitv金色学堂,金色学堂HD,金色学堂频道
 金鹰纪实,金鹰纪实高清
 钓りビジョンHD,钓りビジョン
-镜新闻,镜新闻台,鏡電視新聞台
-镜电视新闻台,镜电视
-阳光卫视
-霹雳台湾台,霹雳湾
+镜新闻,镜新闻台,鏡電視新聞台面包台
 霹雳布袋戏
 青年学苑
 靖洋卡通台,靖洋卡通,靖洋卡通nicebingo
@@ -2921,7 +2990,7 @@ Z频道,zchannel,z频道
 风尚购物
 香港603,香港有线603
 香港C+,re:(?i)^香港C\+[\s\S]*$,Hong Kong C+,C+
-香港NewsWorld,NewsWorld,NewsWorld_
+面包台,NewsWorld,NewsWorld_
 香港国际财经台,香港国际财经
 香港开电视
 香港面包台,面包台,Bread TV
@@ -2931,8 +3000,8 @@ Z频道,zchannel,z频道
 高点电视台,高点电视
 高点育乐台,高点育乐
 高点综合台
-高网
-魅力足球
+
+
 黄金翡翠台,香港黄金翡翠台,Golden Jade,黃金翡翠台,GoldenJade
 黑莓影视
 龙祥时代,龙祥时代台
@@ -2958,4 +3027,5 @@ Z频道,zchannel,z频道
 ＷＯＷＯＷシネマ,ｗｏｗｏｗシネマ
 ＷＯＷＯＷプライム,ｗｏｗｏｗプライム
 ＷＯＷＯＷライブ,ｗｏｗｏｗライブ
+
 
