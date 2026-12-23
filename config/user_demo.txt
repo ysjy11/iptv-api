@@ -776,6 +776,7 @@ MYCINEMAEUROPEHD我的欧洲电影
 钟馗传说
 小欢喜
 我的前半生
+古惑仔
 蜘蛛迷宫（意大利恐怖片）
 1303大厦2013（美国恐怖片）
 13次驱魔（西班牙恐怖片）
@@ -3783,8 +3784,18 @@ DW德国之声
 《红男绿女》慢直播
 慢直播｜跟着课本去旅行《迷人的张家界》
 慢直播｜秦皇岛阿那亚 静听潮起潮落
-
+吉林市·北大湖滑雪场
 北京门头沟清水镇黄安坨村
+徐州湖东路入口
+安溪实验小学路口
+
+
+
+
+
+
+
+
 ❌北京门头沟清水镇黄安坨村
 ❌贵州遵义赤水大瀑布
 ❌河南商丘永城市日月湖景区
@@ -4322,7 +4333,7 @@ CBA今晚直播｜广东东阳光VS四川锦城
 北京-水长城03
 北京-水长城04
 北京大妈有话说er
-
+Smart知识
 
 
 🏯️️北京,#genre#
@@ -5176,6 +5187,7 @@ SMG最强大脑
 兰溪新闻
 兰溪新闻综合
 乐清新闻
+乐清综合
 丽水新闻综合
 临安电视台
 临平新闻
@@ -5371,11 +5383,11 @@ YMG未来
 
 ⛰️️安徽,#genre#
 安徽卫视
-亳州农村频道
 安徽｜导视
 安徽｜肥西新闻
 安徽｜肥西综合
 安徽｜固镇新闻
+安徽｜固镇综合
 安徽｜国际
 安徽合肥公共
 安徽合肥新闻
@@ -5393,10 +5405,10 @@ YMG未来
 安徽生活
 安徽影视
 安徽综艺体育
-
+安徽农村频道
 安庆新闻综合
 蚌埠新闻
-亳州农村
+亳州农村频道
 亳州新闻
 池州公共频道
 池州新闻综合
@@ -7285,8 +7297,6 @@ TVBS欢乐台
 TVBS新闻台
 TVBS亚洲
 TVB翡翠台
-TVB翡翠台 1080P
-TVB翡翠台（备用）
 TVB功夫
 TVB--功夫台
 TVB经典
@@ -7315,8 +7325,7 @@ ViuTVsix
 翡翠北美台
 翡翠剧集台
 翡翠台
-翡翠台 backup
-翡翠台4K
+翡翠台 4K
 翡翠台北美版
 凤凰傳奇
 凤凰卫视
@@ -7325,7 +7334,6 @@ ViuTVsix
 凤凰香港
 凤凰中文
 凤凰资讯
-福建漳州六鳌翡翠湾
 华丽翡翠台
 华丽翡翠台(新加坡)
 华丽翡翠台(硬字幕)
@@ -7342,7 +7350,6 @@ ViuTVsix
 无线新闻台
 无线星河
 无线娱乐
-香港電台(34)
 香港国际财经台
 香港开电视
 香港卫视
@@ -7373,7 +7380,6 @@ SUPER识叹
 SUPER Music
 SUPER金曲
 SUPER煲剧
-SUPER话当年
 SUPER Sports
 myTV SUPER FREE
 myTV SUPER 18台
@@ -7385,10 +7391,6 @@ ROCK综艺娱乐
 创世电视
 神州新闻台
 无线卫星新闻台
-myTV SUPER直播足球3台
-myTV SUPER直播足球4台
-myTV SUPER直播足球5台
-myTV SUPER直播足球6台
 AstroQJ
 nowJelli紫金国际台
 HKTV
@@ -7420,18 +7422,16 @@ TDM娱乐
 澳视葡语
 
 🇹🇼台湾,#genre#
+人間衛視
 美食星球
 台视
-台视 HD
 台视新闻台
 台视综合台
 中视
-中视 HD
 中视新闻台
 中视经典台
 中视菁采台
 华视
-华视 HD
 华视新闻台
 华视教育体育文化台
 华视-爱情大片
@@ -7440,7 +7440,6 @@ TDM娱乐
 华视-喜剧大片
 华视-悬疑恐怖
 民视
-民视 HD
 民视新闻台
 民视第一台
 民视台湾台
@@ -7449,7 +7448,6 @@ TDM娱乐
 民视旅游台
 番薯台
 公视
-公视 HD
 公视2台
 公视3台
 公视台语台
@@ -7543,146 +7541,11 @@ TDM娱乐
 好消息2台
 三立新聞iNEWS
 公視金獎台
-空中英語教室HD頻道
-哆啦Ａ夢台
-
-新哆啦A夢(中文版)
-新哆啦A夢(中文版)2台
-東森娛樂台
-中天亞洲精采台
-短劇馬拉松
-國際大小事
-Golden 強片台
-周星馳台
-Golden影迷台
-全民星攻略 知識開箱
-鄉民大學問
-社會NOW什麼
-啦啦隊獨家專訪
-泰可愛旋風
-演唱會直擊
-健康問良醫
-Freeman @台灣
-饕客揪愛吃
-九九敬老頻道
-長安十二時辰
-韶華若錦
-白髮
-三國
-武媚娘傳奇
-長樂曲
-軍師聯盟
-軍師聯盟2 虎嘯龍吟
-國色芳華
-落花時節又逢君
-楚喬傳
-倚天屠龍記 2019
-鳳囚凰
-步步驚心
-去有風的地方
-佔有姜西
-向風而行
-有你的時光裡
-我的差評女友
-請叫我總監
-綜藝大集合
-豬哥壹級棒
-鬼話連篇
-醫師好辣
-WTO姐妹會
-台灣啟示錄
-法眼黑與白
-一步一腳印 發現新台灣
-威廉沈歡樂送
-11點熱吵店
-麥卡貝網路電視
-回到20歲
-好搭檔
-台灣靈異事件
-我的婆婆怎麼那麼可愛
-村裡來了個暴走女外科
-俗女養成記
-麻醉風暴
-雖然等級只有1級但固有技能是最強的
-擁有超常技能的異世界流浪美食家
-離開A級隊伍的我，和從前的弟子往迷宮深處邁進
-在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～
-刀劍神域(中文版)
-蠟筆小新(中文版)
-我們這一家
-獵人(中文版)
-中華一番(中文版)
-隊長小翼(中文版)
-SPY X FAMILY 間諜家家酒
-無職轉生，到了異世界就拿出真本事
-關於我轉生變成史萊姆這檔事(國)
-夏目友人帳
-怪醫黑傑克TV(中文版)
-鋼之鍊金術師
-JOJO 的奇妙冒險
-葬送的芙莉蓮
-史上最強弟子兼一(中文版)
-忍者亂太郎(中文版)
-膽大黨
-凡爾賽玫瑰
-城市獵人
-生命的贏家
-王子看見二公主
-劣人傳之詭計
-文茜的世界周報
-寰宇全視界
-環球大戰線
-少康戰情室
-國民大會
-台灣最前線
-台灣向前行
-民視異言堂
-電動車時代
-SiCAR愛車酷
-狂人日誌
-脖子解說 Mr. Neck
-食尚玩家-Hello腹餓代
-食尚玩家-天菜就醬吃
-食尚玩家-熱血48小時
-非凡大探索
-台灣1001個故事
-進擊的台灣
-台灣第一等
-溢遊未盡
-台灣真善美
-請問今晚住誰家
-早餐中國
-台灣壹百種味道
-紓壓雷雨聲
-療癒下雨聲
-放鬆的爵士午後
-夏日陽光海浪聲
-大自然流水聲
-Focus風采戲劇台
-八大綜藝台
-八大綜藝台「備用」
 大爱二台
 新唐人亞太台
 东森购物3台
 东森购物4台HD
 CLASSICA 古典樂
-豬哥亮歌廳秀
-尼克兒童頻道
-ABC Australia 澳洲公廣頻道
-镜新闻
-博斯无限2
-博斯無限台
-博斯运动1
-博斯运动2
-博斯高球二台
-時尚運動X
-時尚運動X「備用」
-車迷TV
-CI 罪案偵查頻道
-TV5MONDE STYLE HD 生活時尚
-幸福空間居家台
-爱尔达生活旅游台
-滾動力rollor
 影迷数位纪实台
 視納華仁紀實頻道
 采昌影剧台
@@ -7692,17 +7555,7 @@ TV5MONDE STYLE HD 生活時尚
 非凡商业台
 爱尔达娱乐台
 台视财经
-Focus歡樂綜合台
-ELTV英語學習台
-黃金八點檔
-SUPER獎門人
-28 AI 智慧賽馬
-互動窗 1
-互動窗 2
-东森购物60
 龙华影剧
-七龙珠「解说」
-Suryoyo Sat
 Nice TV 靖天欢乐台
 TVBS精采台
 客台
@@ -7728,174 +7581,5 @@ TW台视新闻
 Discovery科学频道
 新加坡国际
 AXN
-ARIRANGTV
-ARIRANG阿里郎频道
-Arirang World
-JapanimTV
-TV Asahi
-韩国娱乐台KMTV
-A2 CNN Albania
-ABC News
-ABC News Albania
-ABC News Live
-Al Jazeera Documentary
-BBC
-BBC Alba
-BBC Asian Network
-BBC Doctor Who
-BBC Four
-BBC Home
-BBC News
-BBC News Arabic
-BBC One
-BBC Parliament
-BBC Scotland
-BBC Three
-BBC Two
-Bloomberg TV
-CBBC
-CBS News
-CNN-News18
-Class CNBC
-Euronews Albania
-Euronews Bulgaria
-Euronews Deutsch
-Euronews Espanol
-Euronews Francais
-Euronews Italian
-Euronews Romania
-Euronews em Portugues
-Euronews in diretta
-Euronews po-russki
-KBS 1TV
-KBS Korea
-KBS TV
-KBSV 23.1
-KBSWORLD
-NBC News
-NBC News NOW
-RT
-RT News
-Rai News 24
-Sky News
-Sky News Arabia
-Sky News Extra 1
-Sky News Extra 2
-Sky News Extra 3
-Sky News Now
-Sky News Urdu
-Sky News Weather
-Sky Sport News
-Sky Sports News
-TV27 News
-TV5 News
-TVN News
-AMC
-Khushboo Bangla
-Love Thy Neighbor
-NBC Comedy Vault
-Paramount Movie Channel
-Rai Movie
-SBS Drama
-SBS World Movies
-Showtime Extreme
-Showtime Family Zone
-SkyShowtime 1
-SkyShowtime 2
-Sony Canal Novelas
-Sony Movies
-Sony One Comedy HITS
-Starz Comedy
-Starz Kids & Family
-Starz West
-TCM
-TCM 10
-TCM Cinema
-TCM Middle East
-TCM West
-TF1 Series Films
-TV2 Comedy
-Universal Cinema
-Universal Comedy
-Cartoonito
-Nick Jr Club
-Nick Jr. Arabia
-Nick Jr. Latin America
-Nick Jr. Pluto TV
-Nick Schweiz
-NickToons
-Nickelodeon Arabia
-Nickelodeon Asia
-Nickelodeon Clasico
-Nickelodeon Classics
-Nickelodeon Flanders
-Nickelodeon Global
-Nickelodeon Junior
-Nickelodeon Latin America
-Nickelodeon Pluto TV
-Nickelodeon Teen
-Nickelodeon Toons
-Nicktoons Arabia
-Nicktoons CA
-ORF Kids
-PBS Kids
-Rainbow Ruby
-Retro Cartoon
-TV2 Kids
-TeenNick
-Xtrema Cartoons
-You Man Cartoon Channel
-ZB Cartoon
-BBC World News
-CNN
-Discovery
-TLC
-HBO
-HBO Family
-HBO Hits
-HBO Signature
-CINEMAX
-Disney Channel
-Nickelodeon
-Nick Jr.
-Delta TV
-Delta Evros
-Radio Delta 1 TV
-Radio Studio Delta TV
-EBC General Education
-EBC Lifelong Learning
-TBS West
+韩国EBS少儿
 NHKWorld
-チルノヽ
-东映
-东映チャンネル
-日テレNEWS
-日本全天新闻
-日本女子摔角
-日本电视台
-日本|购物频道
-靖天日本台
-经典日本动漫速看
-富士电视台
-东京电视台
-朝日电视台
-WOWOW
-TBS
-NHK综合
-NHK教育
-NHK World
-BS11
-Animax
-日本映画専门
-NHK総合 G
-TBS West
-TBS TV
-NHK World Premium
-NHK World-Japan
-NHK WORLD JAPAN
-NHK World Japan
-NHK World Japan Y
-JTBS Classic
-NHK General TV JOJG-DTV
-TBSテレビ G
-日本映画専门チャンネル
